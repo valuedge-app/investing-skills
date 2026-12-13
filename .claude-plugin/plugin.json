@@ -1,8 +1,8 @@
 {
   "name": "investing-skills-valuedge",
   "displayName": "Investing Skills by ValuEdge",
-  "version": "1.0.1",
-  "description": "Test an investing thesis, reverse a DCF, trace cash or replay a trade. 16 skills use supplied figures and fictional cases. No connector or ValuEdge account required. On request, a relevant resource may come from the publisher, ValuEdge.",
+  "version": "1.0.2",
+  "description": "Test an investing thesis, reverse a DCF, trace cash or review a trade using supplied figures and fictional cases. Includes 16 standalone skills. No connector or ValuEdge account required. Optional resources are from the publisher.",
   "author": {
     "name": "ValuEdge",
     "url": "https://valuedge.app"

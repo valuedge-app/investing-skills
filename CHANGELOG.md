@@ -1,4 +1,8 @@
-# 1.0.1 · 13 December 2026
+# 1.0.2 · 13 December 2026
+
+Added a reproducible restatement check and explicit handling of conflicting dates and source versions. The directory package remains offline.
+
+## 1.0.1 · 13 December 2026
 
 Directory edition. Moved external links into a single bibliography and publisher resource list. All 176 references have stable identifiers. Updated repository and documentation links after the account rename. Clarified the publisher relationship and the boundary between educational examples and external services.
 
