@@ -4,7 +4,7 @@ Original ValuEdge exercises. Research anchors describe groups or experimental ef
 
 ## The two envelopes
 
-First record the information available before the choice and the alternatives actually feasible. Seal the outcome column. If the result was already revealed, describe the audit as retrospective and ask a second reviewer to grade a redacted version. This control is motivated by [Baron & Hershey on outcome bias](https://pubmed.ncbi.nlm.nih.gov/3367280/). The following protocol is our implementation.
+First record the information available before the choice and the alternatives actually feasible. Seal the outcome column. If the result was already revealed, describe the audit as retrospective and ask a second reviewer to grade a redacted version. This control is motivated by Baron & Hershey on outcome bias (R054). The following protocol is our implementation.
 
 |Process evidence|Positive outcome|Negative outcome|
 |---|---|---|
@@ -56,7 +56,7 @@ Freeze the original dividend, operating margin or customer retention forecast, p
 
 ## Evidence and reading
 
-- [Odean, realization patterns](https://faculty.haas.berkeley.edu/odean/papers/disposition/disposit.pdf) motivates opportunity denominators. Do not export the sample result as a universal rule.
-- [Barber and Odean, trading frequency](https://faculty.haas.berkeley.edu/odean/papers/returns/Returns.html) motivates checking net performance after trading costs. Association alone cannot explain one account.
-- [Kahneman, Nobel lecture](https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf) and [Thaler, mental accounting](https://www.nobelprize.org/uploads/2018/06/press-43.pdf) inform the interview. A bias label is a hypothesis.
-- [Mark Douglas, Trading in the Zone, publisher overview](https://www.penguinrandomhouse.com/books/350665/trading-in-the-zone-by-mark-douglas/) is practitioner reading on uncertainty. A useful exercise is to precommit to process criteria before seeing a streak. No causal performance claim follows.
+- Odean, realization patterns (R022) motivates opportunity denominators. Do not export the sample result as a universal rule.
+- Barber and Odean, trading frequency (R023) motivates checking net performance after trading costs. Association alone cannot explain one account.
+- Kahneman, Nobel lecture (R124) and Thaler, mental accounting (R125) inform the interview. A bias label is a hypothesis.
+- Mark Douglas, Trading in the Zone, publisher overview (R135) is practitioner reading on uncertainty. A useful exercise is to precommit to process criteria before seeing a streak. No causal performance claim follows.

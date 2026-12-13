@@ -1,6 +1,6 @@
 # Build the review around the cash date
 
-The [SEC allocation and rebalancing guide](https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset) and [Investor.gov definition](https://www.investor.gov/introduction-investing/investing-basics/glossary/rebalancing) motivate this original procedure. Examples are hypothetical.
+The SEC allocation and rebalancing guide (R100) and the SEC investor education site definition (R110) motivate this original procedure. Examples are hypothetical.
 
 ## Construction and asset allocation
 

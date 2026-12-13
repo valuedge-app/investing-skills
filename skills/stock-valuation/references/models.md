@@ -1,6 +1,6 @@
 # Valuation lab
 
-These are original procedures. Foundations include [Damodaran on discounting](https://pages.stern.nyu.edu/adamodar/pdfiles/eqnotes/dcfall2pg.pdf), [matching multiples](https://pages.stern.nyu.edu/~adamodar/pdfiles/valonlineslides/session14.pdf), [equity awards](https://pages.stern.nyu.edu/~adamodar/pdfiles/eqnotes/valopt.pdf), [Berkshire's 1986 discussion of economic maintenance](https://www.berkshirehathaway.com/letters/1986.html) and [SEC depositary receipts guidance](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-88). All examples are fictional, money and shares in matching millions. All annual payments occur at year-end.
+These are original procedures. Foundations include Damodaran on discounting (R043), matching multiples (R051), equity awards (R048), Berkshire's 1986 discussion of economic maintenance (R073) and SEC depositary receipts guidance (R105). All examples are fictional, money and shares in matching millions. All annual payments occur at year-end.
 
 ## 19–20 • What cash belongs to which claim?
 

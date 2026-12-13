@@ -1,6 +1,6 @@
 # What exposure did the second fund actually add?
 
-This is an original audit using [FINRA on concentration](https://syndication.finra.org/content/concentrate-concentration-risk-0), the [SEC fund guide](https://www.sec.gov/files/investor/pubs/sec-guide-to-mutual-funds.pdf) and [SEC examples of daily leveraged objectives](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/leveraged-investing-strategies-know-risks-using-these-advanced-investment-tools). All figures below are hypothetical.
+This is an original audit using FINRA on concentration (R064), the SEC fund guide (R150) and SEC examples of daily leveraged objectives (R106). All figures below are hypothetical.
 
 ## Reconcile before looking through
 

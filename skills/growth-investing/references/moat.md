@@ -27,4 +27,4 @@ Turn the story into three answerable questions. Use lawful public evidence provi
 
 ## Provenance
 
-[Buffett's discussion of durable economics](https://www.berkshirehathaway.com/letters/2007ltr.pdf), [Pat Dorsey's moat discussion](https://www.morningstar.com/podcasts/the-long-view/pat-dorsey-economic-moats-more) and [Nick Sleep and Qais Zakaria's Nomad letters](https://igyfoundation.org.uk/wp-content/uploads/2026/10/Nomad_Partnership_Letters_1-1-1.pdf) motivate the competitive checks. The [publisher's contents for Philip Fisher](https://www.wiley.com/en-ca/shop/general-finance-investments/common-stocks-and-uncommon-profits-and-other-writings-2nd-edition-p-9781119143130) provide background on field research. The tests here are original public-evidence adaptations.
+Buffett's discussion of durable economics (R076), Pat Dorsey's moat discussion (R121) and Nick Sleep and Qais Zakaria's Nomad letters (R031) motivate the competitive checks. The publisher's contents for Philip Fisher (R167) provide background on field research. The tests here are original public-evidence adaptations.

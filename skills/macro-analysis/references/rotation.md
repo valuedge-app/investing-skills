@@ -1,6 +1,6 @@
 # Is leadership broad enough to support the story?
 
-Use the [Kenneth French industry portfolio construction notes](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library/det_12_ind_port.html), [Cboe's description of VIX horizons](https://www.cboe.com/insights/posts/what-the-vix-and-vix1d-indices-attempt-to-measure-and-how-they-differ/) and [Robert Shiller's historical data notes](https://shillerdata.com/) as measurement anchors. The tests and examples are original. Figures are hypothetical.
+Use the Kenneth French industry portfolio construction notes (R036), Cboe's description of VIX horizons (R080) and Robert Shiller's historical data notes (R060) as measurement anchors. The tests and examples are original. Figures are hypothetical.
 
 ## Sector rotation investigation
 

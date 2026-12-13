@@ -1,184 +1,184 @@
 # Research sources
 
-The index groups citations by original destination and links back to the relevant exercises. Different URLs may refer to one work. “Opened” means a page or document was retrievable during our release audit. “Limited” means the direct retrieval did not complete, even where a search excerpt or publisher record was available. Check any source before relying on it. A publisher record is evidence of scope only. No claim of full-book access, independent replication, endorsement or guaranteed historical performance.
+Find each R-number in the collection bibliography for the original link. This index groups citations by original destination and links back to the relevant exercises. Different URLs may refer to one work. “Opened” means a page or document was retrievable during our release audit. “Limited” means the direct retrieval did not complete, even where a search excerpt or publisher record was available. Check any source before relying on it. A publisher record is evidence of scope only. No claim of full-book access, independent replication, endorsement or guaranteed historical performance.
 
-176 cited URLs · 152 opened · 24 limited. Directory and product research are excluded.
+176 reading references · 152 opened · 24 limited. Directory and product research are excluded.
 
 |Reading|Retrieval|Where used|
 |---|---|---|
-|[Shannon on event anchors](https://alphatrends.net/archives/use-anchored-vwap-avwap/)|Opened|[technical-analysis / measurement](skills/technical-analysis/references/measurement.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[Brian Shannon on multiple timeframes](https://alphatrends.net/wp-content/uploads/2018/10/SFO-Book.pdf)|Opened|[technical-analysis / structure](skills/technical-analysis/references/structure.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[Cambridge mathematical discussion](https://assets.cambridge.org/97805218/19169/excerpt/9780521819169_excerpt.pdf)|Limited|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Charlie Munger's assessment of Berkshire's system](https://berkshirehathaway.com/2014ar/2014ar.pdf)|Opened|[investing / failure](skills/investing/references/failure.md)|
-|[Berkshire's incentive discussion](https://berkshirehathaway.com/letters/1985.html)|Opened|[growth-investing / runway](skills/growth-investing/references/runway.md), [investing / failure](skills/investing/references/failure.md)|
-|[How I Made $2,000,000 in the Stock Market](https://books.google.com/books/about/How_I_Made_2_000_000_in_the_Stock_Market.html?id=-WyrygAACAAJ)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Margin of Safety](https://books.google.com/books/about/Margin_of_Safety.html?id=1QpjAAAACAAJ)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Jack Schwager's Market Wizards](https://books.google.com/books/about/Market_Wizards_Interviews_with_Top_Trade.html?id=K_wdDAAAQBAJ)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[Secrets for Profiting in Bull and Bear Markets](https://books.google.com/books/about/Stan_Weinstein_s_Secrets_For_Profiting_i.html?id=vcj8VCPvSPoC)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[The Outsiders](https://books.google.com/books/about/The_Outsiders.html?id=psSLKgV8IO4C)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Winning on Wall Street contents](https://books.google.com/books?id=MW_FmuvcneEC)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Columbia research on deep value and fundamental risks](https://business.columbia.edu/faculty/research/deep-value-investing-fundamental-risks-and-margin-safety)|Opened|[value-investing / traps](skills/value-investing/references/traps.md)|
-|[Graham and Dodd history](https://business.columbia.edu/heilbrunn/about/valueinvestinghistory)|Opened|[value-investing / claims](skills/value-investing/references/claims.md)|
-|[Buffett’s Columbia account](https://business.columbia.edu/insights/chazen-global-insights/superinvestors-graham-and-doddsville)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Columbia’s Graham & Doddsville interview](https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham%20%26%20Doddsville%20-%20Issue%2018%20-%20Spring%202013_0.pdf)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[The Five Rules for Successful Stock Investing, excerpt](https://catalogimages.wiley.com/images/db/pdf/0471269654.excerpt.pdf)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[The Daily Trading Coach, publisher excerpt](https://catalogimages.wiley.com/images/db/pdf/9780470398562.excerpt.pdf)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[StockCharts on Martin Zweig's breadth thrust](https://chartschool.stockcharts.com/table-of-contents/glossary/glossary-b)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[true range](https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/true-range)|Opened|[technical-analysis / measurement](skills/technical-analysis/references/measurement.md)|
-|[StockCharts bar approximation](https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-overlays/volume-weighted-average-price-vwap)|Opened|[technical-analysis / measurement](skills/technical-analysis/references/measurement.md)|
-|[Dorsey Asset Management presentation](https://dorseyasset.com/wp-content/uploads/2025/07/competitive-advantage-and-capital-allocation_dorsey-asset-management_july-2025.pdf)|Limited|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Odean, realization patterns](https://faculty.haas.berkeley.edu/odean/papers/disposition/disposit.pdf)|Opened|[trading-psychology / review](skills/trading-psychology/references/review.md)|
-|[Barber and Odean, trading frequency](https://faculty.haas.berkeley.edu/odean/papers/returns/Returns.html)|Opened|[trading-psychology / review](skills/trading-psychology/references/review.md)|
-|[A Random Walk Down Wall Street, Princeton profile](https://faculty.princeton.edu/people/burton-gordon-malkiel)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[FRED's vintage policy](https://fred.stlouisfed.org/help/data/understanding-the-data/how-does-fred-update-its-database/)|Opened|[macro-analysis / transmission](skills/macro-analysis/references/transmission.md)|
-|[St. Louis Fed breakeven series](https://fred.stlouisfed.org/series/t10yie)|Opened|[macro-analysis / transmission](skills/macro-analysis/references/transmission.md)|
-|[Gary Klein's project premortem](https://hbr.org/2007/09/performing-a-project-premortem)|Opened|[investing / failure](skills/investing/references/failure.md)|
-|[relative comparison](https://help.stockcharts.com/data-and-ticker-symbols/ticker-symbols/ratio-and-difference-symbols)|Opened|[technical-analysis / measurement](skills/technical-analysis/references/measurement.md)|
-|[Lo, Mamaysky and Wang](https://ideas.repec.org/p/nbr/nberwo/7613.html)|Opened|[technical-analysis / structure](skills/technical-analysis/references/structure.md)|
-|[Nomad letters](https://igyfoundation.org.uk/wp-content/uploads/2021/04/Full_Collection_Nomad_Letters_.pdf)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Nick Sleep and Qais Zakaria's Nomad letters](https://igyfoundation.org.uk/wp-content/uploads/2026/10/Nomad_Partnership_Letters_1-1-1.pdf)|Opened|[growth-investing / moat](skills/growth-investing/references/moat.md)|
-|[Thinking, Fast and Slow](https://images.macmillan.com/folio-assets/rgg-guides/9780374533557RGG.pdf)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Prospect Theory](https://kahneman.scholar.princeton.edu/sites/g/files/toruqf3831/files/kahneman/files/prospect_theory.pdf)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Linda Bradford Raschke's short-term trading material](https://lindaraschke.net/wp-content/uploads/Short-Term-Scalping-Fun-with-Candlesticks.pdf)|Limited|[day-trading / replay](skills/day-trading/references/replay.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[factor construction](https://mba.tuck.dartmouth.edu/pages/faculty/Ken.french/Data_Library/f-f_factors.html)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md), [trading-strategies / validation](skills/trading-strategies/references/validation.md)|
-|[Kenneth French industry portfolio construction notes](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library/det_12_ind_port.html)|Opened|[macro-analysis / rotation](skills/macro-analysis/references/rotation.md)|
-|[His stocks-in-play discussion](https://members.bearbulltraders.com/the-importance-of-finding-stocks-in-play/)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[Wiley on The New Trading for a Living](https://newsroom.wiley.com/press-releases/press-release-details/2014/The-New-Trading-for-a-Living-by-Dr-Alexander-Elder/default.aspx)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[The Daily Trading Coach introduction](https://onlinelibrary.wiley.com/doi/10.1002/9781119197669.ch0)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[Kelly's 1956 log-growth criterion](https://onlinelibrary.wiley.com/doi/10.1002/j.1538-7305.1956.tb03809.x)|Opened|[risk-management / survival](skills/risk-management/references/survival.md)|
-|[Wiley's annotated Reminiscences of a Stock Operator](https://onlinelibrary.wiley.com/doi/book/10.1002/9781119198482)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[The Little Book of Valuation](https://pages.stern.nyu.edu/adamodar/New_Home_Page/littlebook/terminalvalue.htm)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Damodaran on discounting](https://pages.stern.nyu.edu/adamodar/pdfiles/eqnotes/dcfall2pg.pdf)|Opened|[stock-valuation / models](skills/stock-valuation/references/models.md)|
-|[Investment Valuation teaching materials](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/Inv4ed.htm)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Aswath Damodaran on growth](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/invfables/growthdeterminants.htm)|Opened|[growth-investing / runway](skills/growth-investing/references/runway.md), [investing / price](skills/investing/references/price.md)|
-|[Damodaran on capacity to distribute](https://pages.stern.nyu.edu/~adamodar/pdfiles/cfovhds/webcasts/dividends/dividendassessment.pdf)|Opened|[dividend-investing / coverage](skills/dividend-investing/references/coverage.md)|
-|[losses](https://pages.stern.nyu.edu/~adamodar/pdfiles/dcfallA.pdf)|Opened|[stock-valuation / sectors](skills/stock-valuation/references/sectors.md)|
-|[equity awards](https://pages.stern.nyu.edu/~adamodar/pdfiles/eqnotes/valopt.pdf)|Opened|[stock-valuation / models](skills/stock-valuation/references/models.md)|
-|[cyclicals](https://pages.stern.nyu.edu/~adamodar/pdfiles/execs/val2day2022.pdf)|Limited|[stock-valuation / sectors](skills/stock-valuation/references/sectors.md)|
-|[Damodaran on financial firms](https://pages.stern.nyu.edu/~adamodar/pdfiles/papers/finfirm09.pdf)|Opened|[stock-valuation / sectors](skills/stock-valuation/references/sectors.md)|
-|[matching multiples](https://pages.stern.nyu.edu/~adamodar/pdfiles/valonlineslides/session14.pdf)|Opened|[stock-valuation / models](skills/stock-valuation/references/models.md)|
-|[Joel Greenblatt's special-situations book](https://parents.simonandschuster.com/9780684840079)|Opened|[value-investing / claims](skills/value-investing/references/claims.md)|
-|[PCAOB fraud risk considerations](https://pcaobus.org/oversight/standards/auditing-standards/details/AS2401)|Opened|[financial-forensics / risk](skills/financial-forensics/references/risk.md)|
-|[outcome bias](https://pubmed.ncbi.nlm.nih.gov/3367280/)|Opened|[investing-practice / lessons](skills/investing-practice/references/lessons.md), [trading-psychology / review](skills/trading-psychology/references/review.md)|
-|[Kristjan Kullamägi's FAQ](https://qullamaggie.com/faq/)|Opened|[swing-trading / setups](skills/swing-trading/references/setups.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[CFA Institute on the Sortino ratio](https://rpc.cfainstitute.org/-/media/documents/code/gips/the-sortino-ratio.pdf)|Opened|[trading-strategies / measurement](skills/trading-strategies/references/measurement.md)|
-|[CFA Institute, Momentum Crashes and the 52-Week High](https://rpc.cfainstitute.org/research/financial-analysts-journal/2023/momentum-crashes-and-the-52-week-high)|Opened|[swing-trading / setups](skills/swing-trading/references/setups.md)|
-|[Bailey, Borwein, López de Prado and Zhu](https://scholarworks.wmich.edu/math_pubs/42/)|Opened|[trading-strategies / audit](skills/trading-strategies/references/audit.md), [trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Trading System Project](https://seykota.com/tribe/TSP/EA/)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[Robert Shiller's historical data notes](https://shillerdata.com/)|Opened|[macro-analysis / rotation](skills/macro-analysis/references/rotation.md)|
-|[IBD event Q&A](https://shop.investors.com/Images/promotional/Wizards-QA.pdf)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md), [swing-trading / setups](skills/swing-trading/references/setups.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[research on optimized stock portfolios](https://ssrn.com/abstract=2739335)|Limited|[trading-strategies / audit](skills/trading-strategies/references/audit.md)|
-|[Politis and Romano’s circular block method](https://statistics.stanford.edu/technical-reports/circular-block-resampling-procedure-stationary-data)|Opened|[trading-strategies / validation](skills/trading-strategies/references/validation.md)|
-|[FINRA on concentration](https://syndication.finra.org/content/concentrate-concentration-risk-0)|Opened|[portfolio-analysis / exposures](skills/portfolio-analysis/references/exposures.md), [risk-management / sizing](skills/risk-management/references/sizing.md)|
-|[FINRA on duration](https://syndication.finra.org/content/duration-what-interest-rate-hike-could-do-your-bond-portfolio)|Opened|[macro-analysis / transmission](skills/macro-analysis/references/transmission.md)|
-|[TraderFeed on journaling](https://traderfeed.blogspot.com/2014/04/the-power-of-trading-journals.html?m=0)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[Andrew Lo, The Statistics of Sharpe Ratios](https://traders.studentorg.berkeley.edu/papers/The-Statistics-of-Sharpe-Ratios.pdf)|Opened|[trading-strategies / measurement](skills/trading-strategies/references/measurement.md), [trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Initial risk and R multiples](https://vantharp.com/wp-content/uploads/2018/06/A_Short_Lesson_on_R_and_R-multiple.pdf)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md), [trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[The Hudson Sessions](https://www.adamhgrimes.com/the-hudson-sessions/)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[The Siren Song of Factor Timing](https://www.aqr.com/Insights/Research/Journal-Article/The-Siren-Song-of-Factor-Timing)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md), [trading-strategies / validation](skills/trading-strategies/references/validation.md)|
-|[Baupost](https://www.baupost.com/Team/Seth-A-Klarman)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Buffett’s 2023 account](https://www.berkshirehathaway.com/2023ar/2023ar.pdf)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[1986 Berkshire letter](https://www.berkshirehathaway.com/letters/1986.html)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md), [stock-valuation / models](skills/stock-valuation/references/models.md)|
-|[The Intelligent Investor, discussed by Buffett](https://www.berkshirehathaway.com/letters/1990.html)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Buffett's account of Walter Schloss](https://www.berkshirehathaway.com/letters/2006ltr.pdf)|Opened|[value-investing / claims](skills/value-investing/references/claims.md)|
-|[Buffett's discussion of durable economics](https://www.berkshirehathaway.com/letters/2007ltr.pdf)|Opened|[growth-investing / moat](skills/growth-investing/references/moat.md), [investing / committee](skills/investing/references/committee.md)|
-|[Berkshire on low-quality bargains](https://www.berkshirehathaway.com/letters/2014ltr.pdf)|Opened|[value-investing / traps](skills/value-investing/references/traps.md)|
-|[Principles for Navigating Big Debt Crises](https://www.bridgewater.com/big-debt-crises/principles-for-navigating-big-debt-crises-by-ray-dalio.pdf)|Limited|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Al Brooks on trends versus ranges](https://www.brookstradingcourse.com/wp-content/uploads/2016/05/Al-Brooks-Webinar-Distinguishing-Strong-Legs-TR-vs-Trends-May-3-2016.pdf)|Opened|[technical-analysis / structure](skills/technical-analysis/references/structure.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[Cboe's description of VIX horizons](https://www.cboe.com/insights/posts/what-the-vix-and-vix1d-indices-attempt-to-measure-and-how-they-differ/)|Limited|[macro-analysis / rotation](skills/macro-analysis/references/rotation.md)|
-|[firm history](https://www.driehaus.com/about/history)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[later firm research note](https://www.driehaus.com/perspectives/Momentum-in-Molecular-Diagnostic-Stocks)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Driehaus Capital's international growth team](https://www.driehaus.com/strategies/international-growth-equities)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[Michael Mauboussin and Alfred Rappaport, Expectations Investing](https://www.expectationsinvesting.com/)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md), [investing / price](skills/investing/references/price.md), [stock-valuation / reverse](skills/stock-valuation/references/reverse.md)|
-|[Federal Reserve explains liquidity and risk premia](https://www.federalreserve.gov/data/yield-curve-tables/feds200805_1.html)|Opened|[macro-analysis / transmission](skills/macro-analysis/references/transmission.md)|
-|[Federal Reserve research on heterogeneous financing conditions](https://www.federalreserve.gov/econres/feds/firm-financial-conditions-and-the-transmission-of-monetary-policy.htm)|Opened|[macro-analysis / transmission](skills/macro-analysis/references/transmission.md)|
-|[Fidelity on ATR](https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/atr)|Opened|[risk-management / sizing](skills/risk-management/references/sizing.md)|
-|[FINRA regulatory oversight on manipulative trading](https://www.finra.org/rules-guidance/guidance/reports/2025-finra-annual-regulatory-oversight-report/manipulative-trading)|Opened|[market-manipulation / evidence](skills/market-manipulation/references/evidence.md)|
-|[FINRA on day trading risks](https://www.finra.org/rules-guidance/rulebooks/finra-rules/2270)|Opened|[day-trading / replay](skills/day-trading/references/replay.md)|
-|[FINRA on short-sale volume](https://www.finra.org/sites/default/files/2019-07/information-notice-051019.pdf)|Opened|[market-manipulation / ownership](skills/market-manipulation/references/ownership.md)|
-|[FINRA notice 16-19](https://www.finra.org/sites/default/files/notice_other_file_ref/Regulatory-Notice-16-19.pdf)|Opened|[risk-management / sizing](skills/risk-management/references/sizing.md)|
-|[16 Rules for Investment Success](https://www.franklintempleton.com/forms-literature/download/TL-R16)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md), [value-investing / traps](skills/value-investing/references/traps.md)|
-|[Fundsmith essay on defensive companies](https://www.fundsmith.co.uk/news/2015/2040-financial-times-bond-proxies-can-you-afford-not-to-own-them/)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Terry Smith on business quality](https://www.fundsmith.co.uk/news/2024/5553-the-market-nzz-valuation-is-not-as-important-as-quality/)|Opened|[growth-investing / runway](skills/growth-investing/references/runway.md)|
-|[The Alchemy of Finance](https://www.georgesoros.com/1987/10/19/the_alchemy_of_finance/)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[lecture on fallibility and reflexivity](https://www.georgesoros.com/wp-content/uploads/2017/10/the_soros_lectures-human_uncertainty_principle-2017_10_05.pdf)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Goldman Sachs interview transcript](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-talks/stanley-druckenmiller-f/transcript.pdf)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[The Psychology of Money](https://www.harriman-house.com/authors/morgan-housel/the-psychology-of-money/9780857197696)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[IASB supplier finance guidance](https://www.ifrs.org/news-and-events/news/2023/05/iasb-increases-transparency-of-companies-supplier-finance/)|Opened|[financial-forensics / risk](skills/financial-forensics/references/risk.md)|
-|[asset allocation](https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset)|Opened|[investing-practice / lessons](skills/investing-practice/references/lessons.md), [portfolio-analysis / policy](skills/portfolio-analysis/references/policy.md)|
-|[Investor.gov on compounding](https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/what-compound-interest)|Opened|[investing-practice / lessons](skills/investing-practice/references/lessons.md)|
-|[SEC on trading outside regular hours](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/extended-hours-trading-investor-bulletin)|Opened|[day-trading / replay](skills/day-trading/references/replay.md)|
-|[SEC investor alert on relationship scams](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/pump-and-dump-schemes-fueled-relationship-investment-scams-investor-alert)|Opened|[market-manipulation / evidence](skills/market-manipulation/references/evidence.md)|
-|[SEC investor bulletin on stop orders](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-15)|Opened|[swing-trading / audit](skills/swing-trading/references/audit.md)|
-|[SEC depositary receipts guidance](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-88)|Opened|[stock-valuation / models](skills/stock-valuation/references/models.md)|
-|[SEC examples of daily leveraged objectives](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/leveraged-investing-strategies-know-risks-using-these-advanced-investment-tools)|Opened|[portfolio-analysis / exposures](skills/portfolio-analysis/references/exposures.md)|
-|[the SEC BDC bulletin](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/publicly-traded-business-development-companies-bdcs-investor-bulletin)|Opened|[stock-valuation / sectors](skills/stock-valuation/references/sectors.md)|
-|[SEC 10-K guide](https://www.investor.gov/introduction-investing/getting-started/researching-investments/how-read-10-k)|Opened|[financial-forensics / claims](skills/financial-forensics/references/claims.md)|
-|[SEC ex-dividend explanation](https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and)|Opened|[dividend-investing / calendar](skills/dividend-investing/references/calendar.md)|
-|[Investor.gov definition](https://www.investor.gov/introduction-investing/investing-basics/glossary/rebalancing)|Opened|[portfolio-analysis / policy](skills/portfolio-analysis/references/policy.md)|
-|[SEC short sale overview](https://www.investor.gov/introduction-investing/investing-basics/glossary/short-sales)|Opened|[financial-forensics / claims](skills/financial-forensics/references/claims.md)|
-|[William O'Neil historical studies](https://www.investors.com/how-to-invest/how-to-invest-in-stocks-bill-oneil-analysis/)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[Investor’s Business Daily discussion of How to Make Money in Stocks](https://www.investors.com/how-to-invest/investors-corner/earnings-growth-is-essential-but-better-when-its-also-steady-heres-how-to-find-it/)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[David Ryan's cyclical watchlist coverage](https://www.investors.com/market-trend/the-big-picture/stock-market-melts-early-losses-six-cyclical-stocks-that-u-s-investing-champion-david-ryan-is-eyeing-closely/)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[The Variation of Certain Speculative Prices](https://www.jstor.org/stable/2350970)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Financial Shenanigans](https://www.mheducation.com/highered/mhp/product/financial-shenanigans-fourth-edition.html)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Security Analysis](https://www.mheducation.com/highered/mhp/product/security-analysis-seventh-edition-principles-techniques.html)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Trade Like a Stock Market Wizard](https://www.mheducation.com/highered/mhp/product/trade-like-stock-market-wizard-how-achieve-super-performance-stocks-any-market.html)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Think & Trade Like a Champion](https://www.minervini.com/books)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[Adaptive Markets Hypothesis](https://www.mit.edu/~alo/Papers/JPM2004.pdf)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Pat Dorsey's moat discussion](https://www.morningstar.com/podcasts/the-long-view/pat-dorsey-economic-moats-more)|Limited|[growth-investing / moat](skills/growth-investing/references/moat.md)|
-|[Narrative Economics](https://www.nber.org/papers/w23075)|Limited|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[NBER's US cycle methodology](https://www.nber.org/research/business-cycle-dating/business-cycle-dating-procedure-frequently-asked-questions)|Limited|[macro-analysis / transmission](skills/macro-analysis/references/transmission.md)|
-|[Kahneman's Nobel lecture on judgment](https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf)|Limited|[investing / failure](skills/investing/references/failure.md), [trading-psychology / review](skills/trading-psychology/references/review.md)|
-|[Thaler, mental accounting](https://www.nobelprize.org/uploads/2018/06/press-43.pdf)|Limited|[trading-psychology / review](skills/trading-psychology/references/review.md), [trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Speculative Asset Prices](https://www.nobelprize.org/uploads/2018/06/shiller-lecture.pdf)|Limited|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Howard Marks on consensus](https://www.oaktreecapital.com/docs/default-source/memos/i-beg-to-differ.pdf)|Opened|[investing / price](skills/investing/references/price.md)|
-|[Panmure House](https://www.oaktreecapital.com/insights/memo/conversation-at-panmure-house)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[The Best of…](https://www.oaktreecapital.com/insights/memo/the-best-of)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[The Disciplined Trader, author biography](https://www.penguinrandomhouse.com/authors/240181/mark-douglas/)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Fooled by Randomness](https://www.penguinrandomhouse.com/books/176225/fooled-by-randomness-by-nassim-nicholas-taleb/9781400067930/)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Antifragile](https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/ebook/)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Competition Demystified](https://www.penguinrandomhouse.com/books/291699/competition-demystified-by-bruce-greenwald-and-judd-kahn/)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[John Murphy's Technical Analysis of the Financial Markets](https://www.penguinrandomhouse.com/books/350647/technical-analysis-of-the-financial-markets-by-john-j-murphy/)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[Mark Douglas, Trading in the Zone, publisher overview](https://www.penguinrandomhouse.com/books/350665/trading-in-the-zone-by-mark-douglas/)|Opened|[trading-psychology / review](skills/trading-psychology/references/review.md), [trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Trading in the Zone](https://www.penguinrandomhouse.com/books/350665/trading-in-the-zone-by-mark-douglas/9780735201446/)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[The Disciplined Trader](https://www.penguinrandomhouse.com/books/352442/the-disciplined-trader-by-mark-douglas-and-paula-t-webb/)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[The Man Who Solved the Market](https://www.penguinrandomhouse.com/books/557104/the-man-who-solved-the-market-by-gregory-zuckerman/)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[The Black Swan](https://www.penguinrandomhouse.com/series/INO/incerto/)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Nareit's FFO definition](https://www.reit.com/glossary/funds-operation-ffo)|Opened|[dividend-investing / coverage](skills/dividend-investing/references/coverage.md)|
-|[Nareit FFO guidance](https://www.reit.com/sites/default/files/2018-FFO-white-paper-%2811-27-18%29.pdf)|Opened|[stock-valuation / sectors](skills/stock-valuation/references/sectors.md)|
-|[Common risk factors in the returns on stocks and bonds](https://www.sciencedirect.com/science/article/pii/0304405X93900235)|Limited|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[issuer distribution notice filed with the SEC](https://www.sec.gov/Archives/edgar/data/1793855/000110465926135160/tm2627282d7_ex99-xcx3.htm)|Opened|[dividend-investing / calendar](skills/dividend-investing/references/calendar.md)|
-|[an SEC-filed BDC example of noncash interest and non-accrual](https://www.sec.gov/Archives/edgar/data/1948368/000119312526344614/ck0001948368-20260630.htm)|Opened|[dividend-investing / coverage](skills/dividend-investing/references/coverage.md)|
-|[SEC Form 13F instructions](https://www.sec.gov/about/forms/form13f.pdf)|Opened|[market-manipulation / ownership](skills/market-manipulation/references/ownership.md)|
-|[SEC financial statement guide](https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements)|Opened|[financial-forensics / cash](skills/financial-forensics/references/cash.md)|
-|[SEC microcap guide](https://www.sec.gov/about/reports-publications/investorpubsmicrocapstock)|Opened|[value-investing / claims](skills/value-investing/references/claims.md)|
-|[SEC reporting manual on pro forma information](https://www.sec.gov/files/cf-frm-nov2020.pdf)|Opened|[value-investing / claims](skills/value-investing/references/claims.md)|
-|[SEC guide to Forms 3, 4 and 5](https://www.sec.gov/files/forms-3-4-5.pdf)|Opened|[market-manipulation / ownership](skills/market-manipulation/references/ownership.md)|
-|[SEC fund guide](https://www.sec.gov/files/investor/pubs/sec-guide-to-mutual-funds.pdf)|Opened|[portfolio-analysis / exposures](skills/portfolio-analysis/references/exposures.md)|
-|[SEC filing guide](https://www.sec.gov/files/reada10k.pdf)|Opened|[investing / committee](skills/investing/references/committee.md)|
-|[SEC liquidity discussion](https://www.sec.gov/files/rules/final/2020/33-10890.pdf)|Opened|[financial-forensics / risk](skills/financial-forensics/references/risk.md)|
-|[non-GAAP interpretations](https://www.sec.gov/rules-regulations/staff-guidance/corporation-finance-interpretations/non-gaap-financial-measures)|Opened|[financial-forensics / cash](skills/financial-forensics/references/cash.md), [investing / committee](skills/investing/references/committee.md), [value-investing / traps](skills/value-investing/references/traps.md)|
-|[SEC staff FAQ on Form 13F](https://www.sec.gov/rules-regulations/staff-guidance/frequently-asked-questions-about-form-13f)|Opened|[market-manipulation / ownership](skills/market-manipulation/references/ownership.md)|
-|[SEC guidance on share-based payment](https://www.sec.gov/rules-regulations/staff-guidance/staff-accounting-bulletins/staff-accounting-bulletin-120)|Opened|[financial-forensics / cash](skills/financial-forensics/references/cash.md)|
-|[Beating the Street](https://www.simonandschuster.com/books/Beating-the-Street/Peter-Lynch/9780671891633)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Nicolas Darvas's memoir record](https://www.simonandschuster.com/books/How-I-Made-%242-000-000-in-the-Stock-Market/Nicolas-Darvas/9798880905584)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[Peter Lynch and John Rothchild's One Up on Wall Street](https://www.simonandschuster.com/books/One-Up-On-Wall-Street/Peter-Lynch/9780743200400)|Opened|[growth-investing / runway](skills/growth-investing/references/runway.md), [investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Quality of Earnings](https://www.simonandschuster.com/books/Quality-of-Earnings/Thornton-L-Oglove/9780684863757)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[You Can Be a Stock Market Genius](https://www.simonandschuster.com/books/You-Can-Be-a-Stock-Market-Genius/Joel-Greenblatt/9780684840079)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Mike Bellafiore's The PlayBook](https://www.smbtraining.com/blog/the-playbook-by-mike-bellafiore)|Opened|[day-trading / replay](skills/day-trading/references/replay.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[One Good Trade planning discussion](https://www.smbtraining.com/blog/this-is-a-detailed-trading-plan)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[independent stage-analysis implementation](https://www.stageanalysis.net/)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Stage Analysis on Stan Weinstein's stages](https://www.stageanalysis.net/blog/1248342/stan-weinsteins-stages-now-available-in-stage-analysis-screener)|Opened|[swing-trading / setups](skills/swing-trading/references/setups.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[Tony Robbins on asymmetric outcomes](https://www.tonyrobbins.com/blog/invest-like-a-multibillionaire)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[Michael Covel's secondary account](https://www.turtletrader.com/rules/)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
-|[publisher's contents for Philip Fisher](https://www.wiley.com/en-ca/shop/general-finance-investments/common-stocks-and-uncommon-profits-and-other-writings-2nd-edition-p-9781119143130)|Limited|[growth-investing / moat](skills/growth-investing/references/moat.md)|
-|[The Art of Short Selling](https://www.wiley.com/en-ca/the-art-of-short-selling-p-9780471146322)|Limited|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Common Stocks and Uncommon Profits](https://www.wiley.com/en-gb/Common%2BStocks%2Band%2BUncommon%2BProfits%2Band%2BOther%2BWritings%2C%2B2nd%2BEdition-p-9781119143130)|Limited|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[The Little Book That Beats the Market](https://www.wiley.com/en-gb/the-little-book-that-beats-the-market-p-9780470893661)|Limited|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Wiley’s description of the follow-up](https://www.wiley.com/en-se/the-little-book-that-still-beats-the-market-p-9780470926710)|Limited|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[Advances in Financial Machine Learning](https://www.wiley.com/en-us/advances-in-financial-machine-learning-p-9781119482109)|Limited|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Against the Gods](https://www.wiley.com/en-us/shop/general-finance-investments/against-the-gods-the-remarkable-story-of-risk-p-9780471295631)|Limited|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
-|[Edwin Lefèvre’s Reminiscences of a Stock Operator](https://www.wiley.com/en-us/shop/general-finance-investments/reminiscences-of-a-stock-operator-with-new-commentary-and-insights-on-the-life-and-times-of-jesse-livermore-annotated-edition-p-9781119198482)|Limited|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
-|[The Little Book of Value Investing](https://www.wiley.com/en-us/shop/general-finance-investments/the-little-book-of-value-investing-p-9780470055892)|Limited|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md), [value-investing / traps](skills/value-investing/references/traps.md)|
-|[The Dhandho Investor](https://www.wiley.com/en-us/the-dhandho-investor-the-low-risk-value-method-to-high-returns-p-9780470043899)|Limited|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md), [value-investing / traps](skills/value-investing/references/traps.md)|
+|Shannon on event anchors (R001)|Opened|[technical-analysis / measurement](skills/technical-analysis/references/measurement.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|Brian Shannon on multiple timeframes (R002)|Opened|[technical-analysis / structure](skills/technical-analysis/references/structure.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|Cambridge mathematical discussion (R003)|Limited|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Charlie Munger's assessment of Berkshire's system (R004)|Opened|[investing / failure](skills/investing/references/failure.md)|
+|Berkshire's incentive discussion (R005)|Opened|[growth-investing / runway](skills/growth-investing/references/runway.md), [investing / failure](skills/investing/references/failure.md)|
+|How I Made $2,000,000 in the Stock Market (R006)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Margin of Safety (R007)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Jack Schwager's Market Wizards (R008)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|Secrets for Profiting in Bull and Bear Markets (R009)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|The Outsiders (R010)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Winning on Wall Street contents (R011)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Columbia research on deep value and fundamental risks (R012)|Opened|[value-investing / traps](skills/value-investing/references/traps.md)|
+|Graham and Dodd history (R013)|Opened|[value-investing / claims](skills/value-investing/references/claims.md)|
+|Buffett’s Columbia account (R014)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Columbia’s Graham & Doddsville interview (R015)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|The Five Rules for Successful Stock Investing, excerpt (R016)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|The Daily Trading Coach, publisher excerpt (R017)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|StockCharts on Martin Zweig's breadth thrust (R018)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|true range (R019)|Opened|[technical-analysis / measurement](skills/technical-analysis/references/measurement.md)|
+|StockCharts bar approximation (R020)|Opened|[technical-analysis / measurement](skills/technical-analysis/references/measurement.md)|
+|Dorsey Asset Management presentation (R021)|Limited|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Odean, realization patterns (R022)|Opened|[trading-psychology / review](skills/trading-psychology/references/review.md)|
+|Barber and Odean, trading frequency (R023)|Opened|[trading-psychology / review](skills/trading-psychology/references/review.md)|
+|A Random Walk Down Wall Street, Princeton profile (R024)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|FRED's vintage policy (R025)|Opened|[macro-analysis / transmission](skills/macro-analysis/references/transmission.md)|
+|St. Louis Fed breakeven series (R026)|Opened|[macro-analysis / transmission](skills/macro-analysis/references/transmission.md)|
+|Gary Klein's project premortem (R027)|Opened|[investing / failure](skills/investing/references/failure.md)|
+|relative comparison (R028)|Opened|[technical-analysis / measurement](skills/technical-analysis/references/measurement.md)|
+|Lo, Mamaysky and Wang (R029)|Opened|[technical-analysis / structure](skills/technical-analysis/references/structure.md)|
+|Nomad letters (R030)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Nick Sleep and Qais Zakaria's Nomad letters (R031)|Opened|[growth-investing / moat](skills/growth-investing/references/moat.md)|
+|Thinking, Fast and Slow (R032)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Prospect Theory (R033)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Linda Bradford Raschke's short-term trading material (R034)|Limited|[day-trading / replay](skills/day-trading/references/replay.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|factor construction (R035)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md), [trading-strategies / validation](skills/trading-strategies/references/validation.md)|
+|Kenneth French industry portfolio construction notes (R036)|Opened|[macro-analysis / rotation](skills/macro-analysis/references/rotation.md)|
+|His stocks-in-play discussion (R037)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|Wiley on The New Trading for a Living (R038)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|The Daily Trading Coach introduction (R039)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|Kelly's 1956 log-growth criterion (R040)|Opened|[risk-management / survival](skills/risk-management/references/survival.md)|
+|Wiley's annotated Reminiscences of a Stock Operator (R041)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|The Little Book of Valuation (R042)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Damodaran on discounting (R043)|Opened|[stock-valuation / models](skills/stock-valuation/references/models.md)|
+|Investment Valuation teaching materials (R044)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Aswath Damodaran on growth (R045)|Opened|[growth-investing / runway](skills/growth-investing/references/runway.md), [investing / price](skills/investing/references/price.md)|
+|Damodaran on capacity to distribute (R046)|Opened|[dividend-investing / coverage](skills/dividend-investing/references/coverage.md)|
+|losses (R047)|Opened|[stock-valuation / sectors](skills/stock-valuation/references/sectors.md)|
+|equity awards (R048)|Opened|[stock-valuation / models](skills/stock-valuation/references/models.md)|
+|cyclicals (R049)|Limited|[stock-valuation / sectors](skills/stock-valuation/references/sectors.md)|
+|Damodaran on financial firms (R050)|Opened|[stock-valuation / sectors](skills/stock-valuation/references/sectors.md)|
+|matching multiples (R051)|Opened|[stock-valuation / models](skills/stock-valuation/references/models.md)|
+|Joel Greenblatt's special-situations book (R052)|Opened|[value-investing / claims](skills/value-investing/references/claims.md)|
+|PCAOB fraud risk considerations (R053)|Opened|[financial-forensics / risk](skills/financial-forensics/references/risk.md)|
+|outcome bias (R054)|Opened|[investing-practice / lessons](skills/investing-practice/references/lessons.md), [trading-psychology / review](skills/trading-psychology/references/review.md)|
+|Kristjan Kullamägi's FAQ (R055)|Opened|[swing-trading / setups](skills/swing-trading/references/setups.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|CFA Institute on the Sortino ratio (R056)|Opened|[trading-strategies / measurement](skills/trading-strategies/references/measurement.md)|
+|CFA Institute, Momentum Crashes and the 52-Week High (R057)|Opened|[swing-trading / setups](skills/swing-trading/references/setups.md)|
+|Bailey, Borwein, López de Prado and Zhu (R058)|Opened|[trading-strategies / audit](skills/trading-strategies/references/audit.md), [trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Trading System Project (R059)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|Robert Shiller's historical data notes (R060)|Opened|[macro-analysis / rotation](skills/macro-analysis/references/rotation.md)|
+|IBD event Q&A (R061)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md), [swing-trading / setups](skills/swing-trading/references/setups.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|research on optimized stock portfolios (R062)|Limited|[trading-strategies / audit](skills/trading-strategies/references/audit.md)|
+|Politis and Romano’s circular block method (R063)|Opened|[trading-strategies / validation](skills/trading-strategies/references/validation.md)|
+|FINRA on concentration (R064)|Opened|[portfolio-analysis / exposures](skills/portfolio-analysis/references/exposures.md), [risk-management / sizing](skills/risk-management/references/sizing.md)|
+|FINRA on duration (R065)|Opened|[macro-analysis / transmission](skills/macro-analysis/references/transmission.md)|
+|TraderFeed on journaling (R066)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|Andrew Lo, The Statistics of Sharpe Ratios (R067)|Opened|[trading-strategies / measurement](skills/trading-strategies/references/measurement.md), [trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Initial risk and R multiples (R068)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md), [trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|The Hudson Sessions (R069)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|The Siren Song of Factor Timing (R070)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md), [trading-strategies / validation](skills/trading-strategies/references/validation.md)|
+|Baupost (R071)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Buffett’s 2023 account (R072)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|1986 Berkshire letter (R073)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md), [stock-valuation / models](skills/stock-valuation/references/models.md)|
+|The Intelligent Investor, discussed by Buffett (R074)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Buffett's account of Walter Schloss (R075)|Opened|[value-investing / claims](skills/value-investing/references/claims.md)|
+|Buffett's discussion of durable economics (R076)|Opened|[growth-investing / moat](skills/growth-investing/references/moat.md), [investing / committee](skills/investing/references/committee.md)|
+|Berkshire on low-quality bargains (R077)|Opened|[value-investing / traps](skills/value-investing/references/traps.md)|
+|Principles for Navigating Big Debt Crises (R078)|Limited|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Al Brooks on trends versus ranges (R079)|Opened|[technical-analysis / structure](skills/technical-analysis/references/structure.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|Cboe's description of VIX horizons (R080)|Limited|[macro-analysis / rotation](skills/macro-analysis/references/rotation.md)|
+|firm history (R081)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|later firm research note (R082)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Driehaus Capital's international growth team (R083)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|Michael Mauboussin and Alfred Rappaport, Expectations Investing (R084)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md), [investing / price](skills/investing/references/price.md), [stock-valuation / reverse](skills/stock-valuation/references/reverse.md)|
+|Federal Reserve explains liquidity and risk premia (R085)|Opened|[macro-analysis / transmission](skills/macro-analysis/references/transmission.md)|
+|Federal Reserve research on heterogeneous financing conditions (R086)|Opened|[macro-analysis / transmission](skills/macro-analysis/references/transmission.md)|
+|Fidelity on ATR (R087)|Opened|[risk-management / sizing](skills/risk-management/references/sizing.md)|
+|FINRA regulatory oversight on manipulative trading (R088)|Opened|[market-manipulation / evidence](skills/market-manipulation/references/evidence.md)|
+|FINRA on day trading risks (R089)|Opened|[day-trading / replay](skills/day-trading/references/replay.md)|
+|FINRA on short-sale volume (R090)|Opened|[market-manipulation / ownership](skills/market-manipulation/references/ownership.md)|
+|FINRA notice 16-19 (R091)|Opened|[risk-management / sizing](skills/risk-management/references/sizing.md)|
+|16 Rules for Investment Success (R092)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md), [value-investing / traps](skills/value-investing/references/traps.md)|
+|Fundsmith essay on defensive companies (R093)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Terry Smith on business quality (R094)|Opened|[growth-investing / runway](skills/growth-investing/references/runway.md)|
+|The Alchemy of Finance (R095)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|lecture on fallibility and reflexivity (R096)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Goldman Sachs interview transcript (R097)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|The Psychology of Money (R098)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|IASB supplier finance guidance (R099)|Opened|[financial-forensics / risk](skills/financial-forensics/references/risk.md)|
+|asset allocation (R100)|Opened|[investing-practice / lessons](skills/investing-practice/references/lessons.md), [portfolio-analysis / policy](skills/portfolio-analysis/references/policy.md)|
+|the SEC investor education site on compounding (R101)|Opened|[investing-practice / lessons](skills/investing-practice/references/lessons.md)|
+|SEC on trading outside regular hours (R102)|Opened|[day-trading / replay](skills/day-trading/references/replay.md)|
+|SEC investor alert on relationship scams (R103)|Opened|[market-manipulation / evidence](skills/market-manipulation/references/evidence.md)|
+|SEC investor bulletin on stop orders (R104)|Opened|[swing-trading / audit](skills/swing-trading/references/audit.md)|
+|SEC depositary receipts guidance (R105)|Opened|[stock-valuation / models](skills/stock-valuation/references/models.md)|
+|SEC examples of daily leveraged objectives (R106)|Opened|[portfolio-analysis / exposures](skills/portfolio-analysis/references/exposures.md)|
+|the SEC BDC bulletin (R107)|Opened|[stock-valuation / sectors](skills/stock-valuation/references/sectors.md)|
+|SEC 10-K guide (R108)|Opened|[financial-forensics / claims](skills/financial-forensics/references/claims.md)|
+|SEC ex-dividend explanation (R109)|Opened|[dividend-investing / calendar](skills/dividend-investing/references/calendar.md)|
+|the SEC investor education site definition (R110)|Opened|[portfolio-analysis / policy](skills/portfolio-analysis/references/policy.md)|
+|SEC short sale overview (R111)|Opened|[financial-forensics / claims](skills/financial-forensics/references/claims.md)|
+|William O'Neil historical studies (R112)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|Investor’s Business Daily discussion of How to Make Money in Stocks (R113)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|David Ryan's cyclical watchlist coverage (R114)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|The Variation of Certain Speculative Prices (R115)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Financial Shenanigans (R116)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Security Analysis (R117)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Trade Like a Stock Market Wizard (R118)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Think & Trade Like a Champion (R119)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|Adaptive Markets Hypothesis (R120)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Pat Dorsey's moat discussion (R121)|Limited|[growth-investing / moat](skills/growth-investing/references/moat.md)|
+|Narrative Economics (R122)|Limited|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|NBER's US cycle methodology (R123)|Limited|[macro-analysis / transmission](skills/macro-analysis/references/transmission.md)|
+|Kahneman's Nobel lecture on judgment (R124)|Limited|[investing / failure](skills/investing/references/failure.md), [trading-psychology / review](skills/trading-psychology/references/review.md)|
+|Thaler, mental accounting (R125)|Limited|[trading-psychology / review](skills/trading-psychology/references/review.md), [trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Speculative Asset Prices (R126)|Limited|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Howard Marks on consensus (R127)|Opened|[investing / price](skills/investing/references/price.md)|
+|Panmure House (R128)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|The Best of… (R129)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|The Disciplined Trader, author biography (R130)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Fooled by Randomness (R131)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Antifragile (R132)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Competition Demystified (R133)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|John Murphy's Technical Analysis of the Financial Markets (R134)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|Mark Douglas, Trading in the Zone, publisher overview (R135)|Opened|[trading-psychology / review](skills/trading-psychology/references/review.md), [trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Trading in the Zone (R136)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|The Disciplined Trader (R137)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|The Man Who Solved the Market (R138)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|The Black Swan (R139)|Opened|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Nareit's FFO definition (R140)|Opened|[dividend-investing / coverage](skills/dividend-investing/references/coverage.md)|
+|Nareit FFO guidance (R141)|Opened|[stock-valuation / sectors](skills/stock-valuation/references/sectors.md)|
+|Common risk factors in the returns on stocks and bonds (R142)|Limited|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|issuer distribution notice filed with the SEC (R143)|Opened|[dividend-investing / calendar](skills/dividend-investing/references/calendar.md)|
+|an SEC-filed BDC example of noncash interest and non-accrual (R144)|Opened|[dividend-investing / coverage](skills/dividend-investing/references/coverage.md)|
+|SEC Form 13F instructions (R145)|Opened|[market-manipulation / ownership](skills/market-manipulation/references/ownership.md)|
+|SEC financial statement guide (R146)|Opened|[financial-forensics / cash](skills/financial-forensics/references/cash.md)|
+|SEC microcap guide (R147)|Opened|[value-investing / claims](skills/value-investing/references/claims.md)|
+|SEC reporting manual on pro forma information (R148)|Opened|[value-investing / claims](skills/value-investing/references/claims.md)|
+|SEC guide to Forms 3, 4 and 5 (R149)|Opened|[market-manipulation / ownership](skills/market-manipulation/references/ownership.md)|
+|SEC fund guide (R150)|Opened|[portfolio-analysis / exposures](skills/portfolio-analysis/references/exposures.md)|
+|SEC filing guide (R151)|Opened|[investing / committee](skills/investing/references/committee.md)|
+|SEC liquidity discussion (R152)|Opened|[financial-forensics / risk](skills/financial-forensics/references/risk.md)|
+|non-GAAP interpretations (R153)|Opened|[financial-forensics / cash](skills/financial-forensics/references/cash.md), [investing / committee](skills/investing/references/committee.md), [value-investing / traps](skills/value-investing/references/traps.md)|
+|SEC staff FAQ on Form 13F (R154)|Opened|[market-manipulation / ownership](skills/market-manipulation/references/ownership.md)|
+|SEC guidance on share-based payment (R155)|Opened|[financial-forensics / cash](skills/financial-forensics/references/cash.md)|
+|Beating the Street (R156)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Nicolas Darvas's memoir record (R157)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|Peter Lynch and John Rothchild's One Up on Wall Street (R158)|Opened|[growth-investing / runway](skills/growth-investing/references/runway.md), [investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Quality of Earnings (R159)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|You Can Be a Stock Market Genius (R160)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Mike Bellafiore's The PlayBook (R161)|Opened|[day-trading / replay](skills/day-trading/references/replay.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|One Good Trade planning discussion (R162)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|independent stage-analysis implementation (R163)|Opened|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Stage Analysis on Stan Weinstein's stages (R164)|Opened|[swing-trading / setups](skills/swing-trading/references/setups.md), [technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|Tony Robbins on asymmetric outcomes (R165)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|Michael Covel's secondary account (R166)|Opened|[technical-analysis / trader-reading](skills/technical-analysis/references/trader-reading.md)|
+|publisher's contents for Philip Fisher (R167)|Limited|[growth-investing / moat](skills/growth-investing/references/moat.md)|
+|The Art of Short Selling (R168)|Limited|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Common Stocks and Uncommon Profits (R169)|Limited|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|The Little Book That Beats the Market (R170)|Limited|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Wiley’s description of the follow-up (R171)|Limited|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|Advances in Financial Machine Learning (R172)|Limited|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Against the Gods (R173)|Limited|[trading-strategies / quant-reading](skills/trading-strategies/references/quant-reading.md)|
+|Edwin Lefèvre’s Reminiscences of a Stock Operator (R174)|Limited|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md)|
+|The Little Book of Value Investing (R175)|Limited|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md), [value-investing / traps](skills/value-investing/references/traps.md)|
+|The Dhandho Investor (R176)|Limited|[investing-practice / investor-reading](skills/investing-practice/references/investor-reading.md), [value-investing / traps](skills/value-investing/references/traps.md)|

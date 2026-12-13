@@ -1,6 +1,6 @@
 # The strategy destruction test
 
-This is an original audit sequence. Selection bias and performance degradation are documented in [Bailey, Borwein, López de Prado and Zhu](https://scholarworks.wmich.edu/math_pubs/42/) and [research on optimized stock portfolios](https://ssrn.com/abstract=2739335). These checks cannot establish a future edge.
+This is an original audit sequence. Selection bias and performance degradation are documented in Bailey, Borwein, López de Prado and Zhu (R058) and research on optimized stock portfolios (R062). These checks cannot establish a future edge.
 
 ## Before looking at results
 

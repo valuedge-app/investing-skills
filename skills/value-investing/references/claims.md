@@ -26,4 +26,4 @@ For a cash deal, compare close, break and delay outcomes. At price 48, offer 52 
 
 ## Provenance
 
-[Graham and Dodd history](https://business.columbia.edu/heilbrunn/about/valueinvestinghistory), [Buffett's account of Walter Schloss](https://www.berkshirehathaway.com/letters/2006ltr.pdf), [Joel Greenblatt's special-situations book](https://parents.simonandschuster.com/9780684840079), [SEC microcap guide](https://www.sec.gov/about/reports-publications/investorpubsmicrocapstock) and [SEC reporting manual on pro forma information](https://www.sec.gov/files/cf-frm-nov2020.pdf) provide background. Consult current transaction documents for actual terms. The recovery assumptions and branches are original.
+Graham and Dodd history (R013), Buffett's account of Walter Schloss (R075), Joel Greenblatt's special-situations book (R052), SEC microcap guide (R147) and SEC reporting manual on pro forma information (R148) provide background. Consult current transaction documents for actual terms. The recovery assumptions and branches are original.

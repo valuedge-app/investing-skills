@@ -1,6 +1,6 @@
 # 33–36 • Follow the cash
 
-Original illustration informed by the [SEC financial statement guide](https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements) and [non-GAAP interpretations](https://www.sec.gov/rules-regulations/staff-guidance/corporation-finance-interpretations/non-gaap-financial-measures). All amounts in fictional millions.
+Original illustration informed by the SEC financial statement guide (R146) and non-GAAP interpretations (R153). All amounts in fictional millions.
 
 ## Rebuild before explaining
 
@@ -19,7 +19,7 @@ Investigate collection days using average trade receivables divided by matching 
 
 ## 38–39 • Who owns the growth?
 
-[SEC guidance on share-based payment](https://www.sec.gov/rules-regulations/staff-guidance/staff-accounting-bulletins/staff-accounting-bulletin-120) provides accounting context. Our economic analyses below are separate.
+SEC guidance on share-based payment (R155) provides accounting context. Our economic analyses below are separate.
 
 Build an opening-to-closing roll-forward by class. Start with shares outstanding, add vested issuances and exercises net of withholding, acquisition shares, conversions and cash raises. Deduct actual repurchases. Reconcile splits and treasury retirements once. Separate outstanding shares, EPS weighted averages and unvested or out-of-money claims. Exclusion from loss-period diluted EPS does not eliminate potential future dilution.
 

@@ -36,4 +36,4 @@ An analyst predicts a 90% chance of contract renewal. A colleague cites a 60% hi
 
 ## Reading trail
 
-The first and sixth labs adapt educational concepts from [Investor.gov on compounding](https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/what-compound-interest) and [asset allocation](https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset). For the last two, consider [outcome bias](https://pubmed.ncbi.nlm.nih.gov/3367280/). These are original exercises with simplified arithmetic.
+The first and sixth labs adapt educational concepts from the SEC investor education site on compounding (R101) and asset allocation (R100). For the last two, consider outcome bias (R054). These are original exercises with simplified arithmetic.

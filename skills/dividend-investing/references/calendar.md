@@ -1,6 +1,6 @@
 # What reaches the account?
 
-This original exercise follows the [SEC ex-dividend explanation](https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and) and an [issuer distribution notice filed with the SEC](https://www.sec.gov/Archives/edgar/data/1793855/000110465926135160/tm2627282d7_ex99-xcx3.htm). All amounts here are invented for practice.
+This original exercise follows the SEC ex-dividend explanation (R109) and an issuer distribution notice filed with the SEC (R143). All amounts here are invented for practice.
 
 ## Identify the cash claim
 

@@ -1,6 +1,6 @@
 # Could the payout survive a bad year?
 
-Method anchors include [Damodaran on capacity to distribute](https://pages.stern.nyu.edu/~adamodar/pdfiles/cfovhds/webcasts/dividends/dividendassessment.pdf), [Nareit's FFO definition](https://www.reit.com/glossary/funds-operation-ffo) and [an SEC-filed BDC example of noncash interest and non-accrual](https://www.sec.gov/Archives/edgar/data/1948368/000119312526344614/ck0001948368-20260630.htm). The diagnostic below is an original cash stress. Its proxy measures are separate from reported earnings, tax tests and formal covenants. Examples are hypothetical.
+Method anchors include Damodaran on capacity to distribute (R046), Nareit's FFO definition (R140) and an SEC-filed BDC example of noncash interest and non-accrual (R144). The diagnostic below is an original cash stress. Its proxy measures are separate from reported earnings, tax tests and formal covenants. Examples are hypothetical.
 
 ## Operating companies
 

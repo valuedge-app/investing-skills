@@ -1,6 +1,6 @@
 # 40–41, 43 • Challenge the narrative
 
-Use the [SEC 10-K guide](https://www.investor.gov/introduction-investing/getting-started/researching-investments/how-read-10-k) for filing structure and the [SEC short sale overview](https://www.investor.gov/introduction-investing/investing-basics/glossary/short-sales) for directional risk. The procedure and example are original.
+Use the SEC 10-K guide (R108) for filing structure and the SEC short sale overview (R111) for directional risk. The procedure and example are original.
 
 **Before the call** freeze last period's guidance, range, metric definition, currency, acquisition treatment and horizon. Record the publication time. Read risk-factor changes, auditor opinion, control weaknesses and financial statement notes before relying on management's selected KPIs. Compare earlier and latest versions of any revised statement.
 

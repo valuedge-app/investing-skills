@@ -21,4 +21,4 @@ Suppose the reference entry is 50, the ordinary failure exit is 48, the target i
 
 Ordinary reward divided by ordinary risk is 3.80 / 2.20 = 1.73. In a two-outcome model the break-even win fraction is 2.20 / (3.80 + 2.20) = 36.67%. This is a hurdle, not an estimated win rate. If 10% of losses were gaps of this size, a hypothetical sensitivity only, average loss would rise to 2.60 and the hurdle to 40.63%. A reference entry of 52 instead of 50 cuts net upside to 1.80 and increases ordinary loss to 4.20. The same chart no longer offers the original trade economics.
 
-Ask which assumption has evidence. If price gaps through 48, a stop can execute worse and a stop-limit can remain unfilled. The 44 stress is an example, never a maximum loss. See the [SEC investor bulletin on stop orders](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-15).
+Ask which assumption has evidence. If price gaps through 48, a stop can execute worse and a stop-limit can remain unfilled. The 44 stress is an example, never a maximum loss. See the SEC investor bulletin on stop orders (R104).

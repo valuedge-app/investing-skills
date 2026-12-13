@@ -1,3 +1,7 @@
-# 1.0.0 · 13 December 2026
+# 1.0.1 · 13 December 2026
 
-Initial distribution candidate. Sixteen independently packaged skills, staged practice, optional local financial calculations, a test bank and worked cases. Adds an explicit distinction between snapshot receivables and measured collection time after a live trial. No connector, order access or remote computation. A version number identifies these files and does not imply directory approval.
+Directory edition. Moved external links into a single bibliography and publisher resource list. All 176 references have stable identifiers. Updated repository and documentation links after the account rename. Clarified the publisher relationship and the boundary between educational examples and external services.
+
+## 1.0.0 · 13 December 2026
+
+First candidate with sixteen independent skills, original worksheets and staged practice. The directory edition contains no connectors or executable components.

@@ -1,6 +1,6 @@
 # One budget, two exits
 
-An exit threshold creates a decision. Executable losses depend on the next available price. A market stop can slip and a stop limit can remain unfilled. See [FINRA notice 16-19](https://www.finra.org/sites/default/files/notice_other_file_ref/Regulatory-Notice-16-19.pdf). The dual-exit worksheet below is our own stress convention.
+An exit threshold creates a decision. Executable losses depend on the next available price. A market stop can slip and a stop limit can remain unfilled. See FINRA notice 16-19 (R091). The dual-exit worksheet below is our own stress convention.
 
 ## Shares and cash
 
@@ -25,7 +25,7 @@ The $500 budget covers 237 shares under the ordinary exit, 97 under stress, 200 
 
 ## Volatility
 
-True range equals the largest of high minus low, absolute high minus prior close and absolute low minus prior close. Start with the mean of the first N true ranges. Wilder smoothing adds (new range − prior ATR)/N to the old ATR. Align adjusted prices and cadence. See [Fidelity on ATR](https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/atr).
+True range equals the largest of high minus low, absolute high minus prior close and absolute low minus prior close. Start with the mean of the first N true ranges. Wilder smoothing adds (new range − prior ATR)/N to the old ATR. Align adjusted prices and cadence. See Fidelity on ATR (R087).
 
 - Mode = atr
 - Bars = [[105, 101, 100], [104, 102, 103], [110, 109, 103]]
@@ -37,4 +37,4 @@ Ranges 5, 2, 7 give 3.5 then 5.25. A hypothetical 2 ATR distance expands from 7 
 
 Group by shared economic shock, including ETF look-through when dated holdings exist. Record existing risk from current marks to exits for a forward budget, original entry risk for a journal. Keep those bases separate. Add all conditional loss amounts within each simultaneous scenario, divide by current equity. Avoid counting both an ETF and its constituents in the same total. Reprice hedges in that same shock and test failed offsets. Historical correlations alone cannot estimate a forced sale.
 
-For three suppliers each with $300 open downside on $50,000, ordinary heat is 1.8%. If one buyer cancels contracts and all exit at twice their expected loss, heat becomes 3.6%. A 3% group limit leaves no room and is already breached under stress. Conversely three positions with a common industry label may have opposite input-cost sensitivity. Check contract pass-through and hedge dates before aggregating a directional forecast. See [FINRA on concentration](https://syndication.finra.org/content/concentrate-concentration-risk-0).
+For three suppliers each with $300 open downside on $50,000, ordinary heat is 1.8%. If one buyer cancels contracts and all exit at twice their expected loss, heat becomes 3.6%. A 3% group limit leaves no room and is already breached under stress. Conversely three positions with a common industry label may have opposite input-cost sensitivity. Check contract pass-through and hedge dates before aggregating a directional forecast. See FINRA on concentration (R064).

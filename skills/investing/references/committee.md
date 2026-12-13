@@ -27,4 +27,4 @@ Run each pass before drawing a joint conclusion. For each record supporting evid
 
 ## Provenance
 
-The passes and Quay exhibits are original. The [SEC filing guide](https://www.sec.gov/files/reada10k.pdf) locates US disclosures. [SEC staff interpretations](https://www.sec.gov/rules-regulations/staff-guidance/corporation-finance-interpretations/non-gaap-financial-measures) motivate the adjustment check. [Berkshire's 2007 letter](https://www.berkshirehathaway.com/letters/2007ltr.pdf) discusses differences in durable competitive economics and capital needs. Apply local disclosure rules for other issuers.
+The passes and Quay exhibits are original. The SEC filing guide (R151) locates US disclosures. SEC staff interpretations (R153) motivate the adjustment check. Berkshire's 2007 letter (R076) discusses differences in durable competitive economics and capital needs. Apply local disclosure rules for other issuers.

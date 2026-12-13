@@ -22,4 +22,4 @@ These are reproducible conventions for a research exercise. They are not calibra
 
 ## Evidence
 
-[Lo, Mamaysky and Wang](https://ideas.repec.org/p/nbr/nberwo/7613.html) study computational recognition and conditional distributions. [Al Brooks on trends versus ranges](https://www.brookstradingcourse.com/wp-content/uploads/2016/05/Al-Brooks-Webinar-Distinguishing-Strong-Legs-TR-vs-Trends-May-3-2016.pdf) and [Brian Shannon on multiple timeframes](https://alphatrends.net/wp-content/uploads/2018/10/SFO-Book.pdf) offer practitioner perspectives. The confirmation lag, two-close exercise and examples above are original operational choices. Their profitability has not been established.
+Lo, Mamaysky and Wang (R029) study computational recognition and conditional distributions. Al Brooks on trends versus ranges (R079) and Brian Shannon on multiple timeframes (R002) offer practitioner perspectives. The confirmation lag, two-close exercise and examples above are original operational choices. Their profitability has not been established.

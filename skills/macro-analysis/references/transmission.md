@@ -1,6 +1,6 @@
 # From release to exposure
 
-This original workflow draws on [FRED's vintage policy](https://fred.stlouisfed.org/help/data/understanding-the-data/how-does-fred-update-its-database/), [NBER's US cycle methodology](https://www.nber.org/research/business-cycle-dating/business-cycle-dating-procedure-frequently-asked-questions), [Federal Reserve research on heterogeneous financing conditions](https://www.federalreserve.gov/econres/feds/firm-financial-conditions-and-the-transmission-of-monetary-policy.htm) and [FINRA on duration](https://syndication.finra.org/content/duration-what-interest-rate-hike-could-do-your-bond-portfolio). Figures below are hypothetical.
+This original workflow draws on FRED's vintage policy (R025), NBER's US cycle methodology (R123), Federal Reserve research on heterogeneous financing conditions (R086) and FINRA on duration (R065). Figures below are hypothetical.
 
 ## Reconstruct the information set
 
@@ -26,6 +26,6 @@ A policy announcement, overnight funding benchmark, long government yield and bo
 
 A central bank cuts 25 bp when 50 were expected. A long yield rising is consistent with a less accommodative surprise, stronger growth news or a higher term premium. Check short-rate futures before and after, synchronized long real yields and inflation compensation, and co-released guidance. Without that evidence avoid a causal verdict.
 
-The [St. Louis Fed breakeven series](https://fred.stlouisfed.org/series/t10yie) compares nominal and inflation-linked yields. At 4.5% nominal and 2% real, compensation is 2.5 percentage points. The [Federal Reserve explains liquidity and risk premia](https://www.federalreserve.gov/data/yield-curve-tables/feds200805_1.html). A 20 bp increase can reflect those premia even if expected inflation is unchanged. Verify comparable tenors and timing.
+The St. Louis Fed breakeven series (R026) compares nominal and inflation-linked yields. At 4.5% nominal and 2% real, compensation is 2.5 percentage points. The Federal Reserve explains liquidity and risk premia (R085). A 20 bp increase can reflect those premia even if expected inflation is unchanged. Verify comparable tenors and timing.
 
 For an equity, pair the discount-rate shock with revenue, margin, financing and reinvestment changes. Stronger demand can offset tighter financing for one issuer while highly leveraged peers face refinancing stress. Preserve separate channels to avoid counting interest twice in unlevered cash flows.

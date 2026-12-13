@@ -22,9 +22,9 @@ Form 13F covers reportable holdings at a quarter end and can appear weeks later,
 
 ## Primary references
 
-- [FINRA on short-sale volume](https://www.finra.org/sites/default/files/2019-07/information-notice-051019.pdf)
-- [SEC guide to Forms 3, 4 and 5](https://www.sec.gov/files/forms-3-4-5.pdf)
-- [SEC staff FAQ on Form 13F](https://www.sec.gov/rules-regulations/staff-guidance/frequently-asked-questions-about-form-13f)
-- [SEC Form 13F instructions](https://www.sec.gov/about/forms/form13f.pdf)
+- FINRA on short-sale volume (R090)
+- SEC guide to Forms 3, 4 and 5 (R149)
+- SEC staff FAQ on Form 13F (R154)
+- SEC Form 13F instructions (R145)
 
 The four-clock comparison and figures are original analytical aids. Treat disclosures as dated evidence.

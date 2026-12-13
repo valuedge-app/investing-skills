@@ -11,7 +11,7 @@ Define an absorbing floor such as a minimum cash reserve, loss mandate or margin
 - Steps = 4
 - P = 0.5
 
-**Growth criterion.** For a repeated two-outcome bet winning b times stake or losing one stake, expected units are pb − (1−p). Differentiating p log(1+bf)+(1−p) log(1−f) yields f = p − (1−p)/b for interior optima. This application draws on [Kelly's 1956 log-growth criterion](https://onlinelibrary.wiley.com/doi/10.1002/j.1538-7305.1956.tb03809.x). A nonpositive diagnostic implies zero positive stake under this simplified objective, without establishing an opposite trade.
+**Growth criterion.** For a repeated two-outcome bet winning b times stake or losing one stake, expected units are pb − (1−p). Differentiating p log(1+bf)+(1−p) log(1−f) yields f = p − (1−p)/b for interior optima. This application draws on Kelly's 1956 log-growth criterion (R040). A nonpositive diagnostic implies zero positive stake under this simplified objective, without establishing an opposite trade.
 
 - Mode = binary
 - P = 0.55

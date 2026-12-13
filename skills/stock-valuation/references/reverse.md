@@ -1,6 +1,6 @@
 # 21, 27 • What must go right?
 
-[Mauboussin and Rappaport](https://www.expectationsinvesting.com/) motivate studying expectations in market prices. The following is our own conditional model. A price permits many combinations of growth, margins and risk. It cannot reveal a unique consensus.
+Mauboussin and Rappaport (R084) motivate studying expectations in market prices. The following is our own conditional model. A price permits many combinations of growth, margins and risk. It cannot reveal a unique consensus.
 
 1. Freeze a dated price and convert to operating EV by unwinding the claim bridge in the valuation lab. State what the company already earns. Select one unknown. Obtain industry and historical comparisons on the same definitions, excluding hindsight.
 2. Define a feasible interval from capacity, pricing, churn, customer needs and funding. Show endpoint valuations. When no solution lies between them, report the gap. If adding growth destroys value, inspect a grid and identify all crossings before solving. A solver finding a number is insufficient.

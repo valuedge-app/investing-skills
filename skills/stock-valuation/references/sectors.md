@@ -1,6 +1,6 @@
 # 29–32 • Choose the claim first
 
-Our decision procedures draw on [Damodaran on financial firms](https://pages.stern.nyu.edu/~adamodar/pdfiles/papers/finfirm09.pdf), [cyclicals](https://pages.stern.nyu.edu/~adamodar/pdfiles/execs/val2day2022.pdf), [losses](https://pages.stern.nyu.edu/~adamodar/pdfiles/dcfallA.pdf), [Nareit FFO guidance](https://www.reit.com/sites/default/files/2018-FFO-white-paper-%2811-27-18%29.pdf) and [the SEC BDC bulletin](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/publicly-traded-business-development-companies-bdcs-investor-bulletin). These are synthetic diagnostics, not issuer data.
+Our decision procedures draw on Damodaran on financial firms (R050), cyclicals (R049), losses (R047), Nareit FFO guidance (R141) and the SEC BDC bulletin (R107). These are synthetic diagnostics, not issuer data.
 
 ## Financial intermediation
 

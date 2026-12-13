@@ -41,4 +41,4 @@ At $3 EPS, cash break-even requires (80 − 3) / 3 ≈ 25.67×. At 22×, break-e
 
 **Countercase.** At 30× the same business generated a positive result despite multiple compression. The exercise isolates dependence on repricing. It cannot establish which exit multiple will prevail or whether the entry price was irrational.
 
-Original sensitivity exercise drawing on [Michael Mauboussin and Alfred Rappaport, Expectations Investing](https://www.expectationsinvesting.com/), [Howard Marks on consensus](https://www.oaktreecapital.com/docs/default-source/memos/i-beg-to-differ.pdf) and [Aswath Damodaran on growth and reinvestment](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/invfables/growthdeterminants.htm).
+Original sensitivity exercise drawing on Michael Mauboussin and Alfred Rappaport, Expectations Investing (R084), Howard Marks on consensus (R127) and Aswath Damodaran on growth and reinvestment (R045).

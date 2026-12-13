@@ -1,6 +1,6 @@
 # 34, 37, 42 • Find the hidden risk
 
-Use the following original checks with [SEC liquidity discussion](https://www.sec.gov/files/rules/final/2020/33-10890.pdf), [IASB supplier finance guidance](https://www.ifrs.org/news-and-events/news/2023/05/iasb-increases-transparency-of-companies-supplier-finance/) and [PCAOB fraud risk considerations](https://pcaobus.org/oversight/standards/auditing-standards/details/AS2401). A public filing review cannot establish intent or replace audit evidence.
+Use the following original checks with SEC liquidity discussion (R152), IASB supplier finance guidance (R099) and PCAOB fraud risk considerations (R053). A public filing review cannot establish intent or replace audit evidence.
 
 ## Liquidity waterfall
 

@@ -32,6 +32,6 @@ Save the release timestamp, prior expectation and revised information. Separate 
 
 ## Sources and limits
 
-- [Kristjan Kullamägi's FAQ](https://qullamaggie.com/faq/) identifies breakouts and episodic pivots as practitioner setups. [Investor's Business Daily Q&A](https://shop.investors.com/Images/promotional/Wizards-QA.pdf) connects Mark Minervini with the VCP terminology.
-- [Stage Analysis on Stan Weinstein's stages](https://www.stageanalysis.net/blog/1248342/stan-weinsteins-stages-now-available-in-stage-analysis-screener) provides a secondary account. The simplified labels here do not reproduce a proprietary screen.
-- [CFA Institute, Momentum Crashes and the 52-Week High](https://rpc.cfainstitute.org/research/financial-analysts-journal/2023/momentum-crashes-and-the-52-week-high) studies reversal risks in momentum portfolios. It does not validate a single-stock chart rule.
+- Kristjan Kullamägi's FAQ (R055) identifies breakouts and episodic pivots as practitioner setups. Investor's Business Daily Q&A (R061) connects Mark Minervini with the VCP terminology.
+- Stage Analysis on Stan Weinstein's stages (R164) provides a secondary account. The simplified labels here do not reproduce a proprietary screen.
+- CFA Institute, Momentum Crashes and the 52-Week High (R057) studies reversal risks in momentum portfolios. It does not validate a single-stock chart rule.
