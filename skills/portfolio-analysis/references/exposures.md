@@ -18,16 +18,7 @@ A USD 100,000 account holds 50% broad fund, 30% theme fund, 10% direct A and 10%
 - In a scenario where identified A falls 40% with everything else flat, the contribution is −9.2% of the account. This isolates a channel. It cannot bound total losses under joint moves.
 - Replacing 10 percentage points of theme with broad reduces **known** A by 2.2 points. Check the full books, taxes and mandate before considering this scenario.
 
-Optional Python 3 check from the skill directory, using only local code and synthetic inputs:
-
-```python
-from scripts.overlap import audit
-w = {"broad": .50, "theme": .30, "A": .10, "cash": .10}
-f = {"broad": {"A": .08, "B": .04}, "theme": {"A": .30, "B": .10}}
-known, unmapped = audit(w, f)
-```
-
-The function treats positions absent from the fund map as direct. Supply an empty map for a wholly unknown fund. Use flattened holdings, unique canonical labels, decimal weights and no short positions. Manual multiplication works identically.
+Check the exposure by hand. The direct weight of 10% plus half of 8% plus 30% of 30% equals 23%. Keep unknown holdings separate and identify each issuer only once.
 
 ## Compare two ETF candidates
 

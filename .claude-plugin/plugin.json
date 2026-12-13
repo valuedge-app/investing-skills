@@ -3,13 +3,28 @@
   "displayName": "Investing Skills by ValuEdge",
   "version": "1.0.0",
   "description": "Challenge an investment thesis, reverse a DCF, trace cash or replay a trade. Sixteen skills use your figures and fictional practice cases. No data connection or ValuEdge account required.",
-  "author": {"name": "ValuEdge", "url": "https://valuedge.app", "email": "hello@valuedge.app"},
+  "author": {
+    "name": "ValuEdge",
+    "url": "https://valuedge.app",
+    "email": "hello@valuedge.app"
+  },
   "homepage": "https://valuedge.app",
   "repository": "https://github.com/kkfir13/investing-skills",
   "license": "MIT",
-  "icon": "./assets/logo-icon.jpg",
-  "supportUrl": "https://valuedge.app/contact",
-  "privacyPolicyUrl": "https://valuedge.app/privacy",
-  "termsOfServiceUrl": "https://valuedge.app/terms",
-  "keywords": ["investing", "investment research", "value investing", "stock analysis", "financial statements", "stock valuation", "technical analysis", "swing trading", "day trading", "trading psychology", "risk management", "portfolio analysis", "backtesting"]
+  "icon": "./.claude-plugin/icon.jpg",
+  "keywords": [
+    "investing",
+    "investment research",
+    "value investing",
+    "stock analysis",
+    "financial statements",
+    "stock valuation",
+    "technical analysis",
+    "swing trading",
+    "day trading",
+    "trading psychology",
+    "risk management",
+    "portfolio analysis",
+    "backtesting"
+  ]
 }

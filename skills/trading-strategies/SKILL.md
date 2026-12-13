@@ -7,9 +7,9 @@ description: Designs falsifiable trading strategy tests and audits backtests for
 
 Answer “Does this backtest have an edge?” or “How could we test this signal?” Skip “Where is support?” or “Why did I ignore my exit?” State the first decisive weakness and whether it invalidates the test, reduces confidence or requires more data. Never report a simulation as realized performance.
 
-1. If given an idea, ask for the universe, observation clock and first executable price. Draft a rule that another researcher could implement. Before a run, freeze the [trial record](assets/trial.csv) and an economic reason the signal might persist after costs.
+1. If given an idea, ask for the universe, observation clock and first executable price. Draft a rule that another researcher could implement. Before a run, freeze the [trial record](assets/trial.md) and an economic reason the signal might persist after costs.
 2. If given an impressive result, read [the destruction test](references/audit.md). Reconstruct one trade end to end. If the fill precedes the signal, stop inference and show the repair. If only summary ratios exist, explain what they cannot establish.
-3. If given trades or dated returns, choose the correct denominator using [measurement notes](references/measurement.md). Verify that any supplied frequencies match the actual rows. Use [offline calculations](scripts/research.py) or show arithmetic. Do not assume a clean, complete series.
+3. If given trades or dated returns, choose the correct denominator using [measurement notes](references/measurement.md). Verify that any supplied frequencies match the actual rows. Show the arithmetic and units. Do not assume a clean, complete series.
 4. For walk-forward, factor or resampling work, read [validation design](references/validation.md). Identify what remained genuinely untouched and what was chosen after seeing outcomes. Return a runnable research specification when data are missing.
 
 Output **Verdict and evidence → sample and clocks → net results vs alternative → failed checks → competing explanation → next locked test**. Include dates, counts and exposure. For a beginner explain one failure using money. For a researcher include configs, boundaries, exclusions and reproducibility checks. Ask which trials were discarded.

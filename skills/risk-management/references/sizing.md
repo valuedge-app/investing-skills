@@ -8,11 +8,18 @@ Use one currency and price basis. Take whole shares of unlevered linear instrume
 
 For each exit X compute loss per unit = |entry − X| + round-trip variable costs. Include spread, adverse slippage and per-share commissions once. If entry and exit are executable fills, remove costs already embedded. Let B equal equity × user risk fraction, capped by any remaining group or account loss allowance. Reserve round-trip fixed charges F before dividing. Floor max(0, B − F) divided by unit loss. Compute both sizes and take the smallest of these, floor(entry capital cap / entry), and the supplied liquidity limit. Deduct any entry fees from the available capital cap first. Zero shares means no fees. Costs that increase with quantity require re-quoting and recalculation.
 
-Illustration in dollars, piped as a single JSON object to Python 3.10+ running scripts/risk.py on standard input. All examples are hypothetical.
+Hypothetical dollar amounts
 
-~~~json
-{"mode":"size","equity":50000,"budget_fraction":0.01,"entry":50,"stop":48,"stress_exit":45,"round_trip_per_share":0.1,"fixed_fees":2,"capital_cap":10000,"liquidity_shares":120}
-~~~
+- Mode = size
+- Equity = 50000
+- Budget fraction = 0.01
+- Entry = 50
+- Stop = 48
+- Stress exit = 45
+- Round trip per share = 0.1
+- Fixed fees = 2
+- Capital cap = 10000
+- Liquidity shares = 120
 
 The $500 budget covers 237 shares under the ordinary exit, 97 under stress, 200 under entry capital and 120 under liquidity. At 97 shares loss is $205.70 or $496.70. At 120 shares the ordinary exit fits but the shock costs $614. A deeper gap through $40 still breaks the budget. Test whether the stress is plausible for the next catalyst and whether the exit could be delayed.
 
@@ -20,9 +27,9 @@ The $500 budget covers 237 shares under the ordinary exit, 97 under stress, 200 
 
 True range equals the largest of high minus low, absolute high minus prior close and absolute low minus prior close. Start with the mean of the first N true ranges. Wilder smoothing adds (new range − prior ATR)/N to the old ATR. Align adjusted prices and cadence. See [Fidelity on ATR](https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/atr).
 
-~~~json
-{"mode":"atr","bars":[[105,101,100],[104,102,103],[110,109,103]],"window":2}
-~~~
+- Mode = atr
+- Bars = [[105, 101, 100], [104, 102, 103], [110, 109, 103]]
+- Window = 2
 
 Ranges 5, 2, 7 give 3.5 then 5.25. A hypothetical 2 ATR distance expands from 7 to 10.5, reducing whole units on $210 of risk before costs from 30 to 20. Hold any structural invalidation fixed and show volatility as a second scenario. A quiet pre-event ATR can miss a gap entirely. Confirm the event calendar before trusting volatility.
 

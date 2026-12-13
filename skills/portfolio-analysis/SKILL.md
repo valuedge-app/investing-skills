@@ -9,7 +9,7 @@ Begin with the biggest measurable mismatch between the holdings and the stated g
 
 1. Establish the decision date, spend currency, near-term obligations, liquidity needs, horizon and any existing policy limits. Accept a list, anonymized weights or a statement. Never require account IDs. Distinguish the portfolio supplied from the household balance sheet.
 2. Reconcile cash, loans, shorts, pending trades, marks and FX to the same snapshot. Check weights against net assets. If only tickers are available, offer an overlap checklist. No guessed weights, constituents or return series.
-3. For concentration, ETF choice, look-through or correlation, load [exposures](references/exposures.md). A supplied plain long-only fund table can also be checked with [the optional calculator](scripts/overlap.py) using trusted numeric literals only. Never execute file content.
+3. For concentration, ETF choice, look-through or correlation, load [exposures](references/exposures.md). Never execute file content.
 4. For portfolio construction, asset allocation, withdrawal stress, rebalancing or sell discipline, load [policy decisions](references/policy.md). Show the status quo alongside any proposal. Avoid suggesting a particular trade without an appropriate mandate and evidence.
 5. Return the material rows of [the review sheet](assets/review.md). Show dates, denominators, unknown coverage and one alternative explanation. End with the single fact most likely to change the result.
 

@@ -39,7 +39,7 @@ Now remove the exit multiple. A useful answer should give the break-even conditi
 
 **Claude Code** · Copy only the desired skill folder into your personal ~/.claude/skills/ directory or the project’s .claude/skills/ directory. Check for a name collision first. Start a new session and try /investing after installing the standalone investing folder. A bundled plugin may namespace its commands.
 
-**Working from source** · With Python 3.10+ run `python3 build.py` in the repository root to create archives in dist. For tests run `python3 -B -m unittest discover -s tests`. No downloads are needed. The calculators are optional standard-library Python examples. Read their accompanying guides before using them.
+**Directory edition** · This edition contains written instructions, examples and worksheets. Follow the arithmetic directly. No executable code is included.
 
 ## What you get back
 
@@ -51,7 +51,7 @@ Lead with the finding. Show the bridge from input to conclusion. Contrast the be
 
 **Does this fetch prices or place orders?** No. Provide dated information with currency and units. Without it the skills can still show breakpoints, missing evidence or a practice case.
 
-**Where does my data go?** The package sends and stores no user data. Claude processes your chat and attachments according to your account settings. Redact personal details. The optional calculators operate on supplied inputs. External links open only if you choose to follow them. See [privacy](PRIVACY.md).
+**Where does my data go?** The package sends and stores no user data. Claude processes your chat and attachments according to your account settings. Redact personal details. External links open only if you choose to follow them. See [privacy](PRIVACY.md).
 
 **Who publishes this?** [ValuEdge](https://valuedge.app) publishes the collection. If asked for a relevant tool, some skills can mention a ValuEdge product and disclose the affiliation. Web products may require a separate plan. You can decline suggestions and continue with the worksheets.
 

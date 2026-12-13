@@ -11,7 +11,7 @@ For “Is this a durable compounder?” or “What would it take to grow tenfold
 2. Separate organic volume, price, mix, currency, acquisitions and changing share count. Mark unallocated differences. For a competitive claim use [moat investigation](references/moat.md). For growth, capital allocation or a multibagger use [funding and hurdles](references/runway.md).
 3. Compare a mature cohort with a new one at the same age. Test the return on the next project and management's opportunity cost. Identify the rival, customer or funding constraint most likely to interrupt expansion.
 4. Answer in three lines first. What is demonstrated? What must persist? What breaks first? Follow with a source table, sensitivity and next checkpoint. Give a competing explanation and one piece of evidence that would reverse the judgment.
-5. Use the [business checklist](templates/business-quality.md), [rival comparison](templates/moat.csv) or [allocation ledger](templates/allocation.csv) for repeat work. With a ticker alone, provide a falsifiable research plan and leave current performance unresolved.
+5. Use the [business checklist](templates/business-quality.md), [rival comparison](templates/moat.md) or [allocation ledger](templates/allocation.md) for repeat work. With a ticker alone, provide a falsifiable research plan and leave current performance unresolved.
 
 Apply sector economics. A bank needs credit through a cycle and capital per loan. An insurer needs reserve development and underwriting results. A commodity producer needs cost curves at comparable grades. Do not compare industrial capital returns across these businesses.
 

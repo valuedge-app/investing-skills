@@ -13,7 +13,7 @@ Start with one defensible reading, the horizon it applies to and what would over
 2. Start with the user's holding horizon. Read the next longer interval for context and one shorter for timing only when supplied. Use the [structure and regime rules](references/structure.md) for pivots, zones, price action and failed breaks.
 3. Pick one measure per question from the [measurement guide](references/measurement.md). Show inputs and one calculation. Do not count several transformations of closing price as independent support.
 4. Explain a competing interpretation and the next **completed** observation that would distinguish them. If one bar contains both outcomes and sequence matters, return indeterminate.
-5. For ongoing tracking fill the [chart record](assets/chart-record.csv). Do not issue trade instructions or claim a success probability from a pattern.
+5. For ongoing tracking fill the [chart record](assets/chart-record.md). Do not issue trade instructions or claim a success probability from a pattern.
 
 ## Response
 

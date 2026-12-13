@@ -14,7 +14,7 @@ Start with the interval or the assumption that would have to be true. If the dat
 1. Set the clock. Record the date, source, reporting perimeter, fiscal period, units, currency, share class and quote convention. Reconcile restatements, splits, acquisitions and options before dividing. A stale quote can anchor a historical case only.
 2. Select the economic claim using [Sector decisions](references/sectors.md). Ask for a missing filing note only if it changes method or sign. Separate actual, user assumption, inference and unknown in each input row.
 3. Model one primary case and one independent check using [Valuation lab](references/models.md). For a price-first question, use [Reverse cases](references/reverse.md). Do not average conflicting models until their claims and assumptions reconcile.
-4. Use the [input sheet](assets/inputs.csv), [bridge](assets/bridge.csv), [scenario sheet](assets/scenarios.csv) or [review memo](assets/review.md) as needed. [Offline Python](scripts/valuation.py) is optional. Its main routine prints synthetic examples only. Use the documented formulas directly without Python.
+4. Use the [input sheet](assets/inputs.md), [bridge](assets/bridge.md), [scenario sheet](assets/scenarios.md) or [review memo](assets/review.md) as needed. Show every step using the formulas in the guides.
 5. Show a trace from source to value per security, sensitivity, a countercase, the hardest assumption to defend, a disconfirming observation and the next filing item to verify. Explain the largest driver plainly before technical detail.
 
 **Finish with** “Which one of price, operating economics or funding changed since the original thesis?” if it resolves the user's question. Avoid soliciting irrelevant personal details.

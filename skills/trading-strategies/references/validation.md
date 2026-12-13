@@ -4,11 +4,13 @@
 
 Declare the maximum information span of a label, including delayed executions and positions open across a split. Remove training labels whose outcomes overlap the test. Choose a gap sufficient for that purpose, audit actual timestamps and specify how existing inventory carries over. A gap cannot fix features built with future information.
 
-For Python 3.10+ scripts/research.py, one JSON object on standard input:
+Synthetic observation windows
 
-~~~json
-{"mode":"folds","n":16,"train":6,"gap":2,"test":4}
-~~~
+- Mode = folds
+- N = 16
+- Train = 6
+- Gap = 2
+- Test = 4
 
 Zero-based, exclusive ends give training [0,6) then test [8,12), followed by training [4,10) then test [12,16). Refit only on information available by each cutoff. Earlier results may inform later scheduled fits under a previously locked procedure. Never revise the procedure based on the same test windows and retain the original out-of-sample label. Report leftover rows, turnover at boundaries and a final untouched interval. If the input is smaller than one cycle, report the missing evidence.
 
@@ -16,9 +18,12 @@ Zero-based, exclusive ends give training [0,6) then test [8,12), followed by tra
 
 Our test adapts [Politis and Romano’s circular block method](https://statistics.stanford.edu/technical-reports/circular-block-resampling-procedure-stationary-data) to paired differences. It assumes reasonable stability over time. Treat end-to-start adjacency as artificial, especially near breaks. Choose the unit of evidence. Correlated positions on the same date belong in one marked portfolio return. Subtract synchronized benchmark returns period by period. Draw circular blocks of adjacent differences with replacement, preserving pairing and some local dependence. Join blocks until the original length, truncate and record mean spread. Vary block length around plausible dependence horizons and report seed, draws and sensitivity. Do not resample across structural breaks without disclosing the implied regime mixing.
 
-~~~json
-{"mode":"bootstrap","returns":[0.02,-0.01,0.04,-0.03,0.02,0.03],"benchmark":[0.01,0,0.03,-0.02,0.01,0.02],"block":2,"draws":2000,"seed":17}
-~~~
+- Mode = bootstrap
+- Returns = [0.02, -0.01, 0.04, -0.03, 0.02, 0.03]
+- Benchmark = [0.01, 0, 0.03, -0.02, 0.01, 0.02]
+- Block = 2
+- Draws = 2000
+- Seed = 17
 
 Spread averages 0.333 percentage points per period. The trial with seed 17 on Python 3.12 produced empirical 5th and 95th nearest-rank percentiles of about 0 and 0.667 percentage points. They describe resampled means conditional on observed blocks. They neither forecast unseen crashes nor correct for selection. Six observations illustrate mechanics only. When every observation beats the benchmark by 1 point, every resample also wins by 1 point. This cannot rule out a shock absent from the data. If strategy selection was adaptive, repeat the entire selection inside properly nested training windows.
 

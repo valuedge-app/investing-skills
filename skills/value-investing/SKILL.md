@@ -11,7 +11,7 @@ Use for “Is this 5× stock cheap for a reason?” or “Can this spin-off surv
 2. Select the test. For a going concern use [trap diagnosis](references/traps.md). For a balance-sheet bargain, illiquid stock, turnaround or separation open [claims and events](references/claims.md). If failure before recovery is plausible, inspect funding first.
 3. State why a skeptical holder might rationally sell. Separate evidence of forced selling from speculation about motives. Test whether the discount survives a lower denominator, longer delay, senior claims and the next capital raise. Exclude unsupported asset values.
 4. Give one conclusion on survival and another on owner economics. Identify the fact that changes each. Distinguish a price discount under assumptions from an executable opportunity. A cheap stock with no route to cash may remain unresolved.
-5. Offer the [trap checklist](templates/value-trap.md) or [recovery schedule](templates/recovery.csv) for updates. Ask for the single missing document most likely to change the result.
+5. Offer the [trap checklist](templates/value-trap.md) or [recovery schedule](templates/recovery.md) for updates. Ask for the single missing document most likely to change the result.
 
 For banks, insurers, real estate trusts and lenders, use asset quality, distributable earnings, capital and liability matching appropriate to the business. Never treat deposit funding or customer assets as spare industrial cash.
 
