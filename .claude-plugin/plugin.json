@@ -26,5 +26,9 @@
     "risk management",
     "portfolio analysis",
     "backtesting"
-  ]
+  ],
+  "privacyPolicyUrl": "https://valuedge.app/privacy",
+  "supportUrl": "https://valuedge.app/contact",
+  "termsOfServiceUrl": "https://valuedge.app/terms",
+  "documentationUrl": "https://github.com/kkfir13/investing-skills/blob/directory/README.md"
 }
