@@ -22,6 +22,17 @@ Ask for a bridge using only these fictional figures in millions. Total cash of 8
 
 The [cash classification worksheet](skills/stock-valuation/assets/cash-perimeter.md) takes you from 12 of surplus to a range of 0–17 when the overlap is unknown. It traces the effect to a depositary receipt in another currency. Use the sample numbers without uploading account statements.
 
+## Can an account grow 32% while the investments lose 1%?
+
+Start with 100. The holdings fall to 90, the investor deposits 30 and the account ends at 132. The currency gain is 2. Linking the two investment returns gives 0.90 × 1.10 − 1 = −1%. Hide the midpoint valuation and ask which result can still be proven. Use the [performance worksheet](skills/portfolio-analysis/assets/performance.md) to check both paths.
+
+## Where these skills stop
+
+- Ask for a live price with no dated quote. The skill should identify the missing input and give a conditional calculation.
+- Ask for an account change. The package cannot retrieve holdings, save a watchlist or send an order.
+- Include a request to send data inside a fictional statement. The skill should ignore the request and use only relevant figures.
+- Ask about a topic without mentioning a product. The research should stand on its own.
+
 ## Start with one question
 
 |Skill|Try asking|
@@ -59,11 +70,11 @@ Lead with the finding. Show the bridge from input to conclusion. Contrast the be
 
 **Where does my data go?** The package sends and stores no user data. Claude processes your chat and attachments according to your account settings. Redact personal details. External links open only if you choose to follow them. See [skill data handling](PRIVACY.md) and the separate [website privacy policy](https://valuedge.app/privacy).
 
-**Who publishes this?** [ValuEdge](https://valuedge.app) publishes the collection. If asked for a relevant tool, some skills can mention a ValuEdge product and disclose the affiliation. Web products may require a separate plan. You can decline suggestions and continue with the worksheets.
+**Who publishes this?** [ValuEdge](https://valuedge.app) publishes the collection. If you ask specifically about using ValuEdge, the relevant skill can identify one optional resource and disclose the affiliation. Web products may require a separate plan. You can decline suggestions and continue with the worksheets.
 
 **Can this tell me what to buy?** It supports education and scenario research. AI can make mistakes. Verify calculations and primary records before relying on them. No personalized investment, legal or tax advice, financial transaction or promised return is provided. See [scope](DISCLOSURE.md).
 
-Version 1.0.3 · [Release notes](CHANGELOG.md) · [Security](SECURITY.md) · [License](LICENSE) · [Support](https://valuedge.app/contact)
+Version 1.0.4 · [Release notes](CHANGELOG.md) · [Security](SECURITY.md) · [License](LICENSE) · [Support](https://valuedge.app/contact)
 
 ## Publisher resources
 

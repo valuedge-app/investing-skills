@@ -1,4 +1,8 @@
-# 1.0.3 · 13 December 2026
+# 1.0.4 · 13 December 2026
+
+Clarified when to use supplied evidence, distinguish sample calculations from live data and separate education from account actions. Limited publisher resource suggestions to explicit questions about ValuEdge. Added a redacted portfolio worksheet that separates deposits and withdrawals from investment returns and tests the impact of a missing valuation.
+
+## 1.0.3 · 13 December 2026
 
 Added a cash classification worksheet for overlapping customer and restricted balances, missing-note bounds and a reverse check from depositary receipt to common equity. The new exercise uses fictional figures and requires no account records or connection.
 
