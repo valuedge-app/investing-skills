@@ -16,6 +16,12 @@ Now remove the exit multiple. A useful answer should give the break-even conditi
 
 Give the skill two fictional source extracts. The original annual report shows operating cash flow of 42 and capital spending of 15. The restatement for the same period says 35 and 18, both in millions. Ask for free cash flow and a reconciliation. The answer should use the restated 17, retain 27 as the prior result and attribute the decline of 10 to 7 less operating cash and 3 more spending. If the periods differ, the reconciliation must stay open.
 
+## What if two notes count the same cash?
+
+Ask for a bridge using only these fictional figures in millions. Total cash of 80 includes 50 of customer funds and 45 of restricted funds. The two pools share 40. Another 13 is required for operations. How much surplus cash belongs in a valuation? Then hide the overlap figure and ask for defensible bounds.
+
+The [cash classification worksheet](skills/stock-valuation/assets/cash-perimeter.md) takes you from 12 of surplus to a range of 0–17 when the overlap is unknown. It traces the effect to a depositary receipt in another currency. Use the sample numbers without uploading account statements.
+
 ## Start with one question
 
 |Skill|Try asking|
@@ -57,7 +63,7 @@ Lead with the finding. Show the bridge from input to conclusion. Contrast the be
 
 **Can this tell me what to buy?** It supports education and scenario research. AI can make mistakes. Verify calculations and primary records before relying on them. No personalized investment, legal or tax advice, financial transaction or promised return is provided. See [scope](DISCLOSURE.md).
 
-Version 1.0.2 · [Release notes](CHANGELOG.md) · [Security](SECURITY.md) · [License](LICENSE) · [Support](https://valuedge.app/contact)
+Version 1.0.3 · [Release notes](CHANGELOG.md) · [Security](SECURITY.md) · [License](LICENSE) · [Support](https://valuedge.app/contact)
 
 ## Publisher resources
 

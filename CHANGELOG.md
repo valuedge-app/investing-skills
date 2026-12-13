@@ -1,4 +1,8 @@
-# 1.0.2 · 13 December 2026
+# 1.0.3 · 13 December 2026
+
+Added a cash classification worksheet for overlapping customer and restricted balances, missing-note bounds and a reverse check from depositary receipt to common equity. The new exercise uses fictional figures and requires no account records or connection.
+
+## 1.0.2 · 13 December 2026
 
 Added a reproducible restatement check and explicit handling of conflicting dates and source versions. The directory package remains offline.
 
